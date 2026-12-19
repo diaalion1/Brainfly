@@ -1,0 +1,252 @@
+{
+  "startedUtc": "2026-10-24T21:06:16.403Z",
+  "sourceURL": "http://127.0.0.1:4176",
+  "purpose": "RAM-only state/reset/reload, cancel/confirm mode preservation, explicit scientific fidelity, integrated JSON/CSV export; no conditioned-behavior claim",
+  "checks": [
+    {
+      "offlineLocalOnly": true,
+      "noBrowserErrors": true
+    }
+  ],
+  "modes": [
+    {
+      "mode": "SANDBOX",
+      "checks": {
+        "exactBaselineReset": true,
+        "retrainSameExactFingerprint": true,
+        "cancelPreservesLearnedStateAndWorld": true,
+        "confirmReplacesBrainsPreservesExactWorldAndPlume": true,
+        "reloadDiscardsLearnedState": true,
+        "integratedJSONAndCSVExport": true
+      },
+      "observations": {
+        "initial": {
+          "baseline": "973cf3f0",
+          "working": "973cf3f0",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+          "neurons": "4,096"
+        },
+        "firstPairing": {
+          "baseline": "973cf3f0",
+          "working": "85877768",
+          "changed": 856,
+          "summary": "1 completed trials · 1 retained. Latest proboscis response 0.000 · 856 synapses changed in that trial.",
+          "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+          "neurons": "4,096"
+        },
+        "reset": {
+          "baseline": "973cf3f0",
+          "working": "973cf3f0",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+          "neurons": "4,096"
+        },
+        "retrained": {
+          "baseline": "973cf3f0",
+          "working": "85877768",
+          "changed": 856,
+          "summary": "1 completed trials · 1 retained. Latest proboscis response 0.000 · 856 synapses changed in that trial.",
+          "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+          "neurons": "4,096"
+        },
+        "activePlume": {
+          "particles": 20,
+          "paint": [
+            {
+              "fly": "fly:1",
+              "chemical": "food",
+              "amount": 0.02
+            }
+          ],
+          "sources": [],
+          "recording": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SANDBOX-before-mode.json"
+        },
+        "confirmed": {
+          "fingerprint": {
+            "baseline": "87b8e368",
+            "working": "87b8e368",
+            "changed": 0,
+            "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+            "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+            "neurons": "139,255"
+          },
+          "recording": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SANDBOX-after-confirm.json"
+        },
+        "reloaded": {
+          "baseline": "973cf3f0",
+          "working": "973cf3f0",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+          "neurons": "4,096"
+        },
+        "integratedExports": {
+          "json": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SANDBOX-JSON-export.json",
+          "csv": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SANDBOX-CSV-export.csv",
+          "frames": 2,
+          "bytesCSV": 58534,
+          "neuronCount": 4096,
+          "exactSpikeTicks": 1
+        }
+      }
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "checks": {
+        "exactBaselineReset": true,
+        "retrainSameExactFingerprint": true,
+        "cancelPreservesLearnedStateAndWorld": true,
+        "confirmReplacesBrainsPreservesExactWorldAndPlume": true,
+        "reloadDiscardsLearnedState": true,
+        "explicitFullSubgraphFullBadges": true,
+        "integratedJSONAndCSVExport": true
+      },
+      "observations": {
+        "initial": {
+          "baseline": "87b8e368",
+          "working": "87b8e368",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "firstPairing": {
+          "baseline": "87b8e368",
+          "working": "1364de01",
+          "changed": 103103,
+          "summary": "1 completed trials · 1 retained. Latest proboscis response 0.000 · 103,103 synapses changed in that trial.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "reset": {
+          "baseline": "87b8e368",
+          "working": "87b8e368",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "retrained": {
+          "baseline": "87b8e368",
+          "working": "1364de01",
+          "changed": 103103,
+          "summary": "1 completed trials · 1 retained. Latest proboscis response 0.000 · 103,103 synapses changed in that trial.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "activePlume": {
+          "particles": 28,
+          "paint": [
+            {
+              "fly": "fly:1",
+              "chemical": "food",
+              "amount": 0.02
+            }
+          ],
+          "sources": [
+            {
+              "id": "communication:fly:1",
+              "chemical": "female",
+              "position": {
+                "x": -0.000027988053614637798,
+                "y": 0.000609518627659015,
+                "z": -0.000003191272340329376
+              },
+              "emissionPerSecond": 0.014235707890010302
+            }
+          ],
+          "recording": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SCIENTIFIC-before-mode.json"
+        },
+        "confirmed": {
+          "fingerprint": {
+            "baseline": "973cf3f0",
+            "working": "973cf3f0",
+            "changed": 0,
+            "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+            "badge": "SANDBOX — reduced circuit, not a whole-brain model.",
+            "neurons": "4,096"
+          },
+          "recording": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SCIENTIFIC-after-confirm.json"
+        },
+        "reloaded": {
+          "baseline": "87b8e368",
+          "working": "87b8e368",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "subgraph": {
+          "baseline": "59f53d4e",
+          "working": "59f53d4e",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SCIENTIFIC (subgraph)",
+          "neurons": "4,096"
+        },
+        "restoredFull": {
+          "baseline": "87b8e368",
+          "working": "87b8e368",
+          "changed": 0,
+          "summary": "No measured trials for the selected fly. Start with a probe; empty plots contain no simulated measurements.",
+          "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+          "neurons": "139,255"
+        },
+        "integratedExports": {
+          "json": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SCIENTIFIC-JSON-export.json",
+          "csv": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-adversarial-20261025-SCIENTIFIC-CSV-export.csv",
+          "frames": 2,
+          "bytesCSV": 1872288,
+          "neuronCount": 139255,
+          "exactSpikeTicks": 1
+        }
+      }
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "blockedRequests": [],
+  "requestedURLs": [
+    "http://127.0.0.1:4176/",
+    "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+    "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+    "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+    "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+    "http://127.0.0.1:4176/data/fafb-783/manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/graph.bin",
+    "http://127.0.0.1:4176/data/fafb-783/annotations.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions-manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions.json",
+    "http://127.0.0.1:4176/",
+    "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+    "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+    "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+    "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+    "http://127.0.0.1:4176/",
+    "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+    "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+    "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+    "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+    "http://127.0.0.1:4176/data/fafb-783/manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/graph.bin",
+    "http://127.0.0.1:4176/data/fafb-783/annotations.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions-manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions.json",
+    "http://127.0.0.1:4176/",
+    "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+    "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+    "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+    "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+    "http://127.0.0.1:4176/data/fafb-783/manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/graph.bin",
+    "http://127.0.0.1:4176/data/fafb-783/annotations.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions-manifest.json",
+    "http://127.0.0.1:4176/data/fafb-783/regions.json"
+  ],
+  "open": [],
+  "passed": true,
+  "finishedUtc": "2026-10-24T21:06:59.501Z"
+}

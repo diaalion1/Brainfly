@@ -1,0 +1,6 @@
+# Reproducible large baseline assets are included in the offline distribution,
+# not normal Git blobs. manifest.json pins and acquire/pack scripts regenerate.
+graph.bin
+annotations.json
+regions.json
+morphology/index.json

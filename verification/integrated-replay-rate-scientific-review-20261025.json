@@ -1,0 +1,122 @@
+{
+  "startedUtc": "2026-10-24T21:09:24.878Z",
+  "scope": "Read-only stored playback of two actual quiet full SCIENTIFIC brains; environmental input disabled during original capture. Reuses the unchanged130frame capture from the preceding QA attempt, extending only the QA wait for complete synchronous validation.",
+  "recording": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\integrated-replay-rate-20261025-SCIENTIFIC-recording.json",
+  "recordingSha256": "775a33d3882f201ac9292960a59afa8f93271da9a405e1ee6982ddc26e6ea7ae",
+  "captureFPS": 4.9855072463768115,
+  "frames": 130,
+  "samples": [
+    {
+      "position": "Frame 10 of 130",
+      "achieved": "No playback interval",
+      "display": "0.2 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 19 of 130",
+      "achieved": "No playback interval",
+      "display": "0.2 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 29 of 130",
+      "achieved": "No playback interval",
+      "display": "0.2 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 38 of 130",
+      "achieved": "No playback interval",
+      "display": "0.2 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 47 of 130",
+      "achieved": "No playback interval",
+      "display": "0.2 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 57 of 130",
+      "achieved": "No playback interval",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 66 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 76 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 85 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 94 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 104 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 113 of 130",
+      "achieved": "59.0 fps",
+      "display": "58.9 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 122 of 130",
+      "achieved": "60.0 fps",
+      "display": "60.0 fps",
+      "capture": "5.0 fps",
+      "status": "Playing stored frames"
+    },
+    {
+      "position": "Frame 130 of 130",
+      "achieved": "60.0 fps",
+      "display": "60.0 fps",
+      "capture": "5.0 fps",
+      "status": "End of recording"
+    }
+  ],
+  "errors": [],
+  "passed": true,
+  "sourceHashes": {
+    "src/app.ts": "28e0454c5e449d95b83ebaf265ae423963dd8ea03c876a2933896ff07ab7d87f",
+    "src/replay/recording.ts": "63dc44b35082bf25bcf8706198b75acf3280069986db61d84dcdf042c208a2b9",
+    "src/replay/integrated-neural.ts": "a5b4a4b44e30ddd5cfa48fc6723c4a873a30fa6af7dd3b00b61e19b97a43e4f3",
+    "src/replay/scene-validation.ts": "12eba6ccaa9124412d1beff7f9b52225978edec856e7ca2800f799cd018d0a63"
+  },
+  "loadAndValidateSeconds": 32.90992969999999,
+  "peakAchievedFPS": 60,
+  "peakDisplayFPS": 60,
+  "livePaused": true,
+  "finishedUtc": "2026-10-24T21:10:01.430Z",
+  "sourceStable": true
+}

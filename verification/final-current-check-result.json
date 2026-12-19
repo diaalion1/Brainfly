@@ -1,0 +1,17 @@
+{
+  "completedAtUTC": "2026-10-24T21:07:48.1923924Z",
+  "exitCode": 0,
+  "tests": 396,
+  "passed": 396,
+  "failed": 0,
+  "skipped": 0,
+  "logSha256": "bd94673e8d82bcb49da4df72a573c74f58f3e80c53036ec42776ae41bf04124e",
+  "auditSource": "PASS61sourcefiles",
+  "auditMemory": "PASS60runtimeASTs",
+  "auditNeuralPath": "PASS60ASTs72reviewedmutations",
+  "build": "PASS",
+  "bundleWarning": "app939.66kBgzip258.79kB retained",
+  "frozenContractSha256": "852c4ee03a585cef5e988b0f61ab2e12d0affe5f7c726b657b4817977af877cc",
+  "runtimeAndTestsMatchPriorOfflineSnapshot": true,
+  "sourceAndTestFilesCompared": 131
+}

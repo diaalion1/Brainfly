@@ -1,0 +1,7 @@
+# Visual implementation
+
+Brief-pinned dark scientific workspace; Operate mode. Code-first app shell, no marketing artwork or fabricated data charts. The explicit plan governs the surface and avoids an additional design-selection gate.
+
+Three functional columns: session/mode controls, largest reference viewport plus measured timing/events, contract/provenance inspector. Mobile places arena first, followed by controls and inspector. System UI type is intentional for a dense local tool. Sage denotes selected controls; amber denotes incomplete stub status; low-chroma charcoal surfaces keep reference geometry legible. 1px dividers, small consistent control radius, visible focus and native dialogs protect mode reset decisions.
+
+Phase 2 renders real rigid-body state, direct motor-driven procedural fly joints, shared scent parcels/concentration and physical barriers over the reference grid. Meshes remain educational anatomy; neither bodies nor annotation anchors imply reconstructed morphology. The neural raster uses observed spike events and supports inspection; it does not invent neural activity. All mode/measurement values derive from the current real backend descriptor, worker timing or actual render timestamps. Physical sensors now feed LIF inputs and actual motor spikes drive bodies. The scientific source-ID body proxy and sensory approximations stay visible and inspectable. Directional foraging remains an open Phase 4 experiment; no authored motion or success animation is added. Browser fallback errors remain visible.

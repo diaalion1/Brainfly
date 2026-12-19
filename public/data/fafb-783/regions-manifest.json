@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "file": "regions.json",
+  "sha256": "c290737a3c6256f6230253c928b72dfb74d5bfd032453d36429e11a8411a3ade",
+  "bytes": 3338557,
+  "graphSha256": "bb272f802b6226c35d394683439dc3bb9919e7318f9446ac61ea67fb7b0b266c",
+  "neuronCount": 139255,
+  "regionCount": 80,
+  "method": "dominant-pre-post-synaptic-neuropil-v1",
+  "label": "Dominant pre+post synaptic neuropil (engineering partition; not universal neuron location)",
+  "license": "CC-BY-4.0",
+  "source": {
+    "file": "proofread_connections_783.feather",
+    "url": "https://zenodo.org/records/10676866/files/proofread_connections_783.feather?download=1",
+    "bytes": 852022274,
+    "md5": "f48f972d262323a102aed49af1396b8a",
+    "sha256": "24f960ae3e7d4f8cd30db3b62e99fb5179cc3d1e76d8c155bfb441e9737d3faf",
+    "license": "CC-BY-4.0"
+  },
+  "sourceRows": 16847997,
+  "sourceSynapseSites": 54492922,
+  "endpointSynapseSites": 108985844,
+  "selection": "For each graph root, sum syn_count over all incident pre and post rows by neuropil; choose maximum, lexical ties; zero total => unassigned. No graph, edge, neuron or synaptic weight changed.",
+  "createdUtc": "2026-10-21T21:36:49Z",
+  "preparationSeconds": 14.937
+}

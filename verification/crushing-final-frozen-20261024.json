@@ -1,0 +1,2478 @@
+{
+  "schema": 1,
+  "assay": "Named-part crushing with real neural/motor/physics ablations v1",
+  "startedUtc": "2026-10-24T16:09:44.565Z",
+  "settings": {
+    "seed": 20261024,
+    "neuralTickMs": 1,
+    "durationTicks": 250,
+    "sampleEveryTicks": 20,
+    "settleTicks": 600,
+    "depositedFoodMass": 0.1
+  },
+  "sourceHashes": {
+    "scripts/crushing-assay.mjs": "450ee15b0689cbfa4351520512a5687af2c4f9b5aa16d8dac545e3188f662952",
+    "src/world/crushing.ts": "c8c10c8e3476268fde0a70137cf46f6ed11313d5eb2c49daee62bf78ec8766cc",
+    "src/world/physics.ts": "7bda7e6ff8a12d0f3d888cea2f4604d67135622b725d7daf96726a0ac0a5e035",
+    "src/world/fly-mesh.ts": "35b9945f5f5ca5b22048f587cd495c44e9b410473fe4f90611fdd97521ce2337",
+    "src/mapping/world-sensors.ts": "0e2a0b3206c8df95bc7de45b75f5ce4c88b3c81b11353710b21016293755cdde",
+    "src/mapping/sensory.ts": "5cff7220ca8332a7cd5843a3bcfd835fb8fdc0f09daae9f7bfa5376d9b212519",
+    "src/mapping/motor.ts": "0e080fa929468677414aba3564efc57d8d59a833fe10e7a08314428cfd739a8c",
+    "src/runtime/sensory-delivery.ts": "59b9fcecaafa6b94ed57634c1fad455d9684377fa67234af0e810f376c0f4f1e",
+    "src/brain/backends.ts": "7627f45a474ffa9bf9841f8aa54bd87db5df5a0b016428a291e80848d14cf76a",
+    "src/brain/sandbox.ts": "59cddf4a1b708cc2ef3671d7d105576e81da10364677efde8f74ac2d97593683"
+  },
+  "interpretation": "Damage is an engineering geometry/health proxy. Source wiring is unchanged. Ordinary tactile/vibration input depends on mean surviving leg health; named injury separately recruits disclosed mechanosensory-max-v1 noxious proxies. Odor-only conditions isolate the actual lost antenna input by experimentally omitting all other modalities. These measurement controls do not run in the app. Motor-ablated conditions must retain neural spikes but cannot move horizontally. Native scientific chemotaxis, tissue fracture calibration and articulated appendage collision are not claimed.",
+  "trials": [
+    {
+      "mode": "SANDBOX",
+      "scenario": "intact",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 1003,
+      "receptorSpikes": 1339,
+      "actualMotorSpikes": 52,
+      "totalSpikes": 55221,
+      "maxMotor": 1,
+      "meanForward": 0.20464362825025725,
+      "meanYaw": 0.5010028069880281,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0.0011521255300517193,
+        "y": 0.0006087695496253549,
+        "z": -3.118450448227526e-7
+      },
+      "displacementM": 0.0011521255722551631,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "intact",
+      "condition": "no-input",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "intact",
+      "condition": "receptors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "intact",
+      "condition": "motors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 1737,
+      "receptorSpikes": 2073,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 91310,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "left-antenna",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 44,
+      "olfactorySpikes": 638,
+      "receptorSpikes": 1174,
+      "actualMotorSpikes": 96,
+      "totalSpikes": 36439,
+      "maxMotor": 1,
+      "meanForward": -0.11448582437197677,
+      "meanYaw": -0.9350772751043798,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.0005757468112999132,
+        "y": 0.0006087695496253549,
+        "z": -0.00000769238399543019
+      },
+      "displacementM": 0.000575798196848124,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "left-antenna",
+      "condition": "no-input",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "left-antenna",
+      "condition": "receptors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 44,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "left-antenna",
+      "condition": "motors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 44,
+      "olfactorySpikes": 777,
+      "receptorSpikes": 1313,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 42338,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-antennae",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 16,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 736,
+      "actualMotorSpikes": 114,
+      "totalSpikes": 2977,
+      "maxMotor": 0.5592400340534363,
+      "meanForward": -0.40508527247906395,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.0023471995070479673,
+        "y": 0.000608769549625355,
+        "z": 5.870482211955987e-20
+      },
+      "displacementM": 0.0023471995070479673,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-antennae",
+      "condition": "no-input",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-antennae",
+      "condition": "receptors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 16,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-antennae",
+      "condition": "motors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 16,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 736,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 2863,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "six-legs",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 1737,
+      "receptorSpikes": 2137,
+      "actualMotorSpikes": 189,
+      "totalSpikes": 92956,
+      "maxMotor": 1,
+      "meanForward": -0.14750677027048692,
+      "meanYaw": 0.526241397660222,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "six-legs",
+      "condition": "no-input",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "six-legs",
+      "condition": "receptors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "six-legs",
+      "condition": "motors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 72,
+      "olfactorySpikes": 1737,
+      "receptorSpikes": 2137,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 92767,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-wings",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 80,
+      "olfactorySpikes": 1438,
+      "receptorSpikes": 2174,
+      "actualMotorSpikes": 186,
+      "totalSpikes": 81041,
+      "maxMotor": 1,
+      "meanForward": -0.1468349491911944,
+      "meanYaw": 0.3931074749857978,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.0007767071979868649,
+        "y": 0.0006087695496253549,
+        "z": 2.2087362571518405e-7
+      },
+      "displacementM": 0.0007767072293919799,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-wings",
+      "condition": "no-input",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-wings",
+      "condition": "receptors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 80,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "both-wings",
+      "condition": "motors-silenced",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 80,
+      "olfactorySpikes": 1737,
+      "receptorSpikes": 2473,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 93462,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "intact-odor-only",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 64,
+      "olfactorySpikes": 1003,
+      "receptorSpikes": 1003,
+      "actualMotorSpikes": 52,
+      "totalSpikes": 54526,
+      "maxMotor": 1,
+      "meanForward": 0.20464362825025725,
+      "meanYaw": 0.5010028069880281,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0.0011521255300517193,
+        "y": 0.0006087695496253549,
+        "z": -3.118450448227526e-7
+      },
+      "displacementM": 0.0011521255722551631,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SANDBOX",
+      "scenario": "antennae-odor-only",
+      "condition": "active",
+      "descriptor": "SANDBOX — reduced circuit, not a whole-brain model.",
+      "neurons": 4096,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "intact",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2214,
+      "olfactorySpikes": 61423,
+      "receptorSpikes": 61423,
+      "actualMotorSpikes": 1,
+      "totalSpikes": 94220,
+      "maxMotor": 0.013200884462163165,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.0006088819044049756,
+        "z": 3.656386500911822e-20
+      },
+      "displacementM": 3.3471339040501487e-22,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "intact",
+      "condition": "no-input",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "intact",
+      "condition": "receptors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2214,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "intact",
+      "condition": "motors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2214,
+      "olfactorySpikes": 61423,
+      "receptorSpikes": 61423,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 94219,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "displacementM": 0,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "left-antenna",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2274,
+      "olfactorySpikes": 33488,
+      "receptorSpikes": 90461,
+      "actualMotorSpikes": 646,
+      "totalSpikes": 127908,
+      "maxMotor": 0.4558449323392243,
+      "meanForward": -0.1022048578177289,
+      "meanYaw": -0.03493850423979367,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.0005067400308313894,
+        "y": 0.0006096864644115702,
+        "z": -0.000482002896608086
+      },
+      "displacementM": 0.0006993656062358105,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "left-antenna",
+      "condition": "no-input",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "left-antenna",
+      "condition": "receptors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2274,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "left-antenna",
+      "condition": "motors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2274,
+      "olfactorySpikes": 29482,
+      "receptorSpikes": 86455,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 121463,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-antennae",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2255,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 112525,
+      "actualMotorSpikes": 863,
+      "totalSpikes": 138871,
+      "maxMotor": 0.6417684628101945,
+      "meanForward": -0.11652919122793204,
+      "meanYaw": 0.043047680523557126,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.000596386434326917,
+        "y": 0.0006096983327307486,
+        "z": -0.00045204039107144976
+      },
+      "displacementM": 0.0007483430324451504,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-antennae",
+      "condition": "no-input",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-antennae",
+      "condition": "receptors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2255,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-antennae",
+      "condition": "motors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2255,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 112498,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 137934,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "six-legs",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 61435,
+      "receptorSpikes": 173961,
+      "actualMotorSpikes": 870,
+      "totalSpikes": 229608,
+      "maxMotor": 0.6405485353024065,
+      "meanForward": -0.12603444298285635,
+      "meanYaw": 0.03940213746723076,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.0006097068830379003,
+        "z": 4.39774880102137e-20
+      },
+      "displacementM": 7.7483363915005e-21,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "six-legs",
+      "condition": "no-input",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "six-legs",
+      "condition": "receptors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "six-legs",
+      "condition": "motors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 1,
+          "leg1": 1,
+          "leg2": 1,
+          "leg3": 1,
+          "leg4": 1,
+          "leg5": 1
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 61406,
+      "receptorSpikes": 173932,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 228854,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-wings",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 60817,
+      "receptorSpikes": 173346,
+      "actualMotorSpikes": 858,
+      "totalSpikes": 230441,
+      "maxMotor": 0.6440029575362484,
+      "meanForward": -0.11920691471698922,
+      "meanYaw": 0.03705665630360779,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": -0.0006119592330572585,
+        "y": 0.000608769549625355,
+        "z": -0.0005014873239184101
+      },
+      "displacementM": 0.0007911912783738686,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-wings",
+      "condition": "no-input",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-wings",
+      "condition": "receptors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "both-wings",
+      "condition": "motors-silenced",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 1,
+          "wingRight": 1,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 4469,
+      "olfactorySpikes": 61406,
+      "receptorSpikes": 173932,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 228854,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "intact-odor-only",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0.4384813503882077,
+          "right": 0.3281528382835405
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 0,
+          "right": 0
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 0,
+          "antennaRight": 0,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 2214,
+      "olfactorySpikes": 61423,
+      "receptorSpikes": 61423,
+      "actualMotorSpikes": 1,
+      "totalSpikes": 94220,
+      "maxMotor": 0.013200884462163165,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.0006088819044049756,
+        "z": 3.656386500911822e-20
+      },
+      "displacementM": 3.3471339040501487e-22,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "scenario": "antennae-odor-only",
+      "condition": "active",
+      "descriptor": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+      "neurons": 139255,
+      "firstObservation": {
+        "foodOdor": {
+          "left": 0,
+          "right": 0
+        },
+        "tactile": 0.5410941378835397,
+        "noxious": {
+          "left": 1,
+          "right": 1
+        },
+        "damage": {
+          "head": 0,
+          "thorax": 0,
+          "abdomen": 0,
+          "antennaLeft": 1,
+          "antennaRight": 1,
+          "wingLeft": 0,
+          "wingRight": 0,
+          "leg0": 0,
+          "leg1": 0,
+          "leg2": 0,
+          "leg3": 0,
+          "leg4": 0,
+          "leg5": 0
+        }
+      },
+      "deliveredReceptors": 0,
+      "olfactorySpikes": 0,
+      "receptorSpikes": 0,
+      "actualMotorSpikes": 0,
+      "totalSpikes": 0,
+      "maxMotor": 0,
+      "meanForward": 0,
+      "meanYaw": 0,
+      "origin": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 3.6229151618713203e-20
+      },
+      "finalPosition": {
+        "x": 0,
+        "y": 0.000608769549625355,
+        "z": 5.875754962048176e-20
+      },
+      "displacementM": 2.2528398001768555e-20,
+      "baselineUnchanged": true,
+      "workingUnchanged": true,
+      "changedSynapses": 0
+    }
+  ],
+  "passed": true,
+  "wallSeconds": 33.696160600000006,
+  "dataset": {
+    "neurons": 139255,
+    "graphSha256": "bb272f802b6226c35d394683439dc3bb9919e7318f9446ac61ea67fb7b0b266c",
+    "annotationsSha256": "14e21c70300113e26d68f0a8c7269d6572f97bfba614276a832e01e120db5a37",
+    "motorPolicy": "source-side-round-robin-v2-reverse-proxy",
+    "aversivePolicy": "mechanosensory-max-v1"
+  },
+  "comparisons": [
+    {
+      "mode": "SANDBOX",
+      "intactOdorSpikes": 1003,
+      "crushedAntennaeOdorSpikes": 0,
+      "intactOdorMotorSpikes": 52,
+      "crushedAntennaeOdorMotorSpikes": 0,
+      "intactOdorDisplacementM": 0.0011521255722551631,
+      "crushedAntennaeOdorDisplacementM": 2.2528398001768555e-20
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "intactOdorSpikes": 61423,
+      "crushedAntennaeOdorSpikes": 0,
+      "intactOdorMotorSpikes": 1,
+      "crushedAntennaeOdorMotorSpikes": 0,
+      "intactOdorDisplacementM": 3.3471339040501487e-22,
+      "crushedAntennaeOdorDisplacementM": 2.2528398001768555e-20
+    }
+  ],
+  "completedUtc": "2026-10-24T16:10:18.261Z"
+}

@@ -1,0 +1,4703 @@
+{
+  "schema": 1,
+  "startedUtc": "2026-10-24T16:09:17.615Z",
+  "mode": "SCIENTIFIC",
+  "requestedSeconds": 1200,
+  "workload": "Four independent brains, active courtship neural inputs, transported painted pheromones, dynamic communication, physical receptor delivery, live 3D rendering. Capture/replay is tested separately; capture has a finite explicit budget.",
+  "limits": {
+    "sandboxRenderedFPS": 20,
+    "postWarmupHeapGrowthBytes": 33554432,
+    "postWarmupBackingGrowthBytes": 33554432,
+    "fpsLateEarlyRatio": 0.8
+  },
+  "interpretation": "A bounded stress observation can detect crashes, sustained growth or degradation in this workload; it cannot prove absence of every memory leak. GC samples include page and actual dedicated neural worker. Render fps is independent of neural ticks/s and simulated/wall ratio.",
+  "sourceHashes": {
+    "src/app.ts": "28e0454c5e449d95b83ebaf265ae423963dd8ea03c876a2933896ff07ab7d87f",
+    "src/runtime/brain.worker.ts": "b3192664bca2f2d524b2dccec3186f6132862621a337632f8439d24aadc410a8",
+    "src/runtime/worker-client.ts": "0074de2841c14116278fffd67bf9310e7e159f90cc3f2bc0a48e7c5ab4368c30",
+    "src/communication/channels.ts": "5d70c717e2406d5eb1ff40fc1c83aa980de20b4315578226e80551a23217bd04",
+    "src/mapping/world-sensors.ts": "0e2a0b3206c8df95bc7de45b75f5ce4c88b3c81b11353710b21016293755cdde",
+    "src/world/physics.ts": "7bda7e6ff8a12d0f3d888cea2f4604d67135622b725d7daf96726a0ac0a5e035",
+    "src/replay/integrated-neural.ts": "a5b4a4b44e30ddd5cfa48fc6723c4a873a30fa6af7dd3b00b61e19b97a43e4f3",
+    "src/brain-stubs.ts": "f3e0fdc4a0057e7cddd281c83935a3e0fdd9a62dcacb4289de688e3f052b89eb",
+    "src/contracts.ts": "852c4ee03a585cef5e988b0f61ab2e12d0affe5f7c726b657b4817977af877cc",
+    "src/env.d.ts": "65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5",
+    "src/foundation.ts": "572f8954c7c0936d079cebb9cdeb7e1b9fc93980b81f69383918d8d3d7c7b013",
+    "src/main.ts": "377a3106937cb7126d9cabb7bb274037840a7a6729c18f78fae2cf36f928b95c",
+    "src/module-stubs.ts": "3f1a06e0b1ef0b788276d6c39a1f93c38543f0e27946e77b7105ab7198e44815",
+    "src/scene-geometry.ts": "a6bd8e808097642ef792d3f1974dc8f2e7246bac678416b13cfdba196082e126",
+    "src/scene.ts": "7754b0ffcf7b1d6d8992aa598640f14e59221fea85428893bca92764ccc381e2",
+    "src/style.css": "dcd65d83be34fe81c04395d451461996c6dde73bffc0bff4d37d63911d8af9ef",
+    "src/world/controls-panel.ts": "cc36abdd08619a8fbe6ac2be8d06f0a77c93023ef982d0ca16a42c9353451c6c",
+    "src/world/controls.ts": "a9c5415c4c2e24830fdd2b3ca5eb6e198ee00f1410f4684feff4a74e48ceb8c6",
+    "src/world/crushing-panel.ts": "76579dc8d3f2236ae245a1394a9d4eb5b989e7c069c1f63f34b2165e0c1c1ef8",
+    "src/world/crushing.ts": "c8c10c8e3476268fde0a70137cf46f6ed11313d5eb2c49daee62bf78ec8766cc",
+    "src/world/fly-mesh.ts": "35b9945f5f5ca5b22048f587cd495c44e9b410473fe4f90611fdd97521ce2337",
+    "src/world/index.ts": "51a47fff05627f87f057bfafb45c2f6ab223a2a41438d7e6aa540e66a84455ab",
+    "src/world/scent.ts": "1004233bc63ff4c76e5ed2b2f7d72ec0bb6d5238e0b8c3c88f2a91d0a0aa2c4f",
+    "src/training/cues.ts": "af443f8c387a9d8b0aeec0e025cf00765c57e6e8dd372f1f8135a5e3c413c8d3",
+    "src/training/panel.ts": "390bf7a72447972f8855596a5f04aec91ec0124b95365c054bb7b9dc6e6d6830",
+    "src/training/session.ts": "572ebecad67ae2c8a454ce3e23fffa3f3086fde0c9c2f82224e701b4e33fa120",
+    "src/training/timing.ts": "2a329f4ee3256f68616c926c6a46d5f4d385dc31b2baf6146facc82a7cbbb08b",
+    "src/runtime/driver.ts": "7d0c68809c47820c084a3bd8c3285d8d739e546d2979296603ca0b27b9dea2d1",
+    "src/runtime/local-assets.ts": "c2d0e1fdb3d70a38506fdc32f0d146fd33c33bd708c341ea1bf61f529f3a5d15",
+    "src/runtime/performance-guardrail.ts": "d6f1fd422e9d969a14ec0ac540356ff85a902d3c12a201bfca29fba10a4c1b1b",
+    "src/runtime/protocol.ts": "5841cae60ee09f8fa88eec33562ff48d6b841ab751caa02ff33c9a8606590d23",
+    "src/runtime/raster-selection.ts": "1243c30ca1f7fc3a35d3bf6306bde8559f67e45003f089630b13f34a9d7ab894",
+    "src/runtime/render-channels.ts": "9d03135e9d5649d7b55b916cd546a4abc9c982d24df19f5ac71dc49a7dc62bc9",
+    "src/runtime/render-loop.ts": "157f072c032e1a3c3bb9c3e23daea8f90f4ffae115910f3cafc1ea6937e17568",
+    "src/runtime/render-quality.ts": "9e15029ba67a8701694b1def803a1c3ce2cbb5d2de9a617fd4bd993a98e7530e",
+    "src/runtime/runner.ts": "88a829ae840094ddb6ceadbb1750d2c24e5ad04d03d06dcb6a7e246ff271d8dc",
+    "src/runtime/selection.ts": "2ab7f83c6772b1ab59f34d71733b374c8661e65043c40b80b810ea08544892e0",
+    "src/runtime/sensory-delivery.ts": "59b9fcecaafa6b94ed57634c1fad455d9684377fa67234af0e810f376c0f4f1e",
+    "src/reproduction/neural.ts": "de046b95689a10f0c6405765c93b566ddf6bccc6c0776af6ecba6586d9f5c0f1",
+    "src/reproduction/observer.ts": "e3e4afaff3f21366553463fa8dcb1315fa74b24e406d8e9448cb6eb1aed7a232",
+    "src/reproduction/offspring.ts": "ec296eb93dff899d0701cfdcbea093a3b415f808788df1e6152ec0c397b232a2",
+    "src/replay/capture.ts": "ae63a5188278e9d9f0d5af73bee3bcd22a6931cb68dcd723935cbc8c235c7585",
+    "src/replay/export.ts": "f7edbcf2c99f60d454b2036b52d1451c9078789e7791c7774838f2e361607c06",
+    "src/replay/neural-panel.ts": "1c310076ac991c71c2248f96a75257febd74967391c1920fddc407b3123bc9a3",
+    "src/replay/neural-recording.ts": "1af22d987e02e5ea9585d0b83ea99c56fd78bc796fb1bac1be97d062a29c982c",
+    "src/replay/panel.ts": "5137a26565e6a86e2b8c666af3dcc9760febe40e664d4bc3ed0c7b2a38d341c4",
+    "src/replay/recording.ts": "63dc44b35082bf25bcf8706198b75acf3280069986db61d84dcdf042c208a2b9",
+    "src/replay/scene-validation.ts": "12eba6ccaa9124412d1beff7f9b52225978edec856e7ca2800f799cd018d0a63",
+    "src/mapping/internal-state.ts": "648cc526866cc635b0e6513564a65f89d00de3a5e02cb7f28a37cbc47b36a9d6",
+    "src/mapping/motor.ts": "0e080fa929468677414aba3564efc57d8d59a833fe10e7a08314428cfd739a8c",
+    "src/mapping/sensory.ts": "5cff7220ca8332a7cd5843a3bcfd835fb8fdc0f09daae9f7bfa5376d9b212519",
+    "src/communication/analysis.ts": "d837aa1fb182b984f1230a2df65bd126363766fedb069895ed5dac95bf3fd211",
+    "src/communication/panel.ts": "6df1874a42ffe6ad7cf9418e9ee759d7e60edcd65a8ce37c2d03fe12a9c89e03",
+    "src/communication/study.ts": "09a83a2f6334b680d0d3289248db46de42d7124600894a47f012825b45833c0d",
+    "src/brain/backends.ts": "7627f45a474ffa9bf9841f8aa54bd87db5df5a0b016428a291e80848d14cf76a",
+    "src/brain/graph.ts": "634de61ebcd661e690feb3a0039bc28d3fc2473484005759f7730364dff6d319",
+    "src/brain/lif.ts": "5f78a74832d1512f250af549bc4a4ac267c42b2e632a3a59a9a17b85cd2df8fc",
+    "src/brain/plasticity.ts": "f9302f8835120f15369b8ebd697381a82935f3ab5ad13d2ff06916279fac7e7d",
+    "src/brain/regions.ts": "eaf759f0009afeb8e6268513ed32e9b3e24eba26b37727f4a237f1a81b735550",
+    "src/brain/sandbox.ts": "59cddf4a1b708cc2ef3671d7d105576e81da10364677efde8f74ac2d97593683",
+    "src/brain/subgraph.ts": "1bd6270396adcb1f4d9a73fb867f474cd79723d234a77538bd9dd846e5f35527",
+    "dist/assets/app-DB40u7Kx.css": "1a26c0d5c4c05ce90075765ecfe2e550a3d15e9ebd902136b45a43bbacf95611",
+    "dist/assets/app-DNdy86V5.js": "e6a20c55ad5a6fe98c870e9246cc96087dbf37f6e181c6ba02e97f4e184c174e",
+    "dist/assets/brain.worker-CnaP1VAa.js": "dbb21bb8da5098868273a56c96197225035eaf8dde84d3e8e46ddf0c3ff9abbc",
+    "dist/assets/index-BSb1oXYL.js": "bc90659c5e14cf8e125e6f07a8dfb55504ad8372b32ab839b897a6eed238ac08"
+  },
+  "samples": [
+    {
+      "elapsedSeconds": 0.00003459999999995489,
+      "atUtc": "2026-10-24T16:09:24.833Z",
+      "heap": {
+        "usedSize": 8812412,
+        "totalSize": 10600448,
+        "embedderHeapUsedSize": 4565048,
+        "backingStorageSize": 2077706
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18252816,
+          "totalSize": 19402752,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1087358683
+        }
+      ],
+      "dom": {
+        "time": "0.000",
+        "fps": "30.4 fps · live",
+        "neural": "0 ticks/s",
+        "ratio": "0.000 s/s",
+        "batch": "0.0 ms · last batch",
+        "backlog": "209 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "0",
+        "renderer": "{\"renderMs\":2.5,\"drawCalls\":374,\"triangles\":54966,\"points\":0,\"geometries\":188,\"textures\":3,\"particleCount\":0,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.031697
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.057602
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 7.591525
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.362759
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 2.1261
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.447015
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.035799
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 89333760,
+          "PrivateMemorySize64": 47382528
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32223232,
+          "PrivateMemorySize64": 15331328
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41226240,
+          "PrivateMemorySize64": 13381632
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1303056384,
+          "PrivateMemorySize64": 1240477696
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141328384,
+          "PrivateMemorySize64": 46796800
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19365888,
+          "PrivateMemorySize64": 8192000
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 124731392,
+          "PrivateMemorySize64": 273514496
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 30.012384299999997,
+      "atUtc": "2026-10-24T16:09:54.481Z",
+      "heap": {
+        "usedSize": 12016644,
+        "totalSize": 14532608,
+        "embedderHeapUsedSize": 4772048,
+        "backingStorageSize": 2077946
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19012312,
+          "totalSize": 20189184,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "2.191",
+        "fps": "33.5 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "387.3 ms · last batch",
+        "backlog": "27843 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "174",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":174,\"geometries\":188,\"textures\":3,\"particleCount\":174,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.167454
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.058472
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 47.528985
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.428953
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 7.59324
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.47874
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.036231
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81534976,
+          "PrivateMemorySize64": 38412288
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31870976,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41525248,
+          "PrivateMemorySize64": 13500416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1314844672,
+          "PrivateMemorySize64": 1252376576
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 143040512,
+          "PrivateMemorySize64": 46579712
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19320832,
+          "PrivateMemorySize64": 8089600
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 117813248,
+          "PrivateMemorySize64": 242216960
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 60.008204299999996,
+      "atUtc": "2026-10-24T16:10:24.565Z",
+      "heap": {
+        "usedSize": 10314588,
+        "totalSize": 11386880,
+        "embedderHeapUsedSize": 4256184,
+        "backingStorageSize": 2077946
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18576236,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "4.271",
+        "fps": "36.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "512.1 ms · last batch",
+        "backlog": "55922 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "340",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":340,\"geometries\":188,\"textures\":3,\"particleCount\":340,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.245622
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.059252
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 87.174311
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.430082
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 12.916052
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.490309
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.037411
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81539072,
+          "PrivateMemorySize64": 38412288
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31875072,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41283584,
+          "PrivateMemorySize64": 13053952
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1302040576,
+          "PrivateMemorySize64": 1239322624
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141164544,
+          "PrivateMemorySize64": 44515328
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19402752,
+          "PrivateMemorySize64": 8085504
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119259136,
+          "PrivateMemorySize64": 243671040
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 90.0106069,
+      "atUtc": "2026-10-24T16:10:54.603Z",
+      "heap": {
+        "usedSize": 10681636,
+        "totalSize": 12697600,
+        "embedderHeapUsedSize": 4714008,
+        "backingStorageSize": 2078008
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18626564,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "6.319",
+        "fps": "34.7 fps · live",
+        "neural": "96 ticks/s",
+        "ratio": "0.096 s/s",
+        "batch": "428.1 ms · last batch",
+        "backlog": "83927 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "504",
+        "renderer": "{\"renderMs\":2.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":504,\"geometries\":188,\"textures\":3,\"particleCount\":504,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.311642
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.059569
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 126.64144
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.43068
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 18.081876
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.510101
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.038052
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81539072,
+          "PrivateMemorySize64": 38412288
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41480192,
+          "PrivateMemorySize64": 13119488
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1301286912,
+          "PrivateMemorySize64": 1238827008
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141008896,
+          "PrivateMemorySize64": 44277760
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19402752,
+          "PrivateMemorySize64": 8085504
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118210560,
+          "PrivateMemorySize64": 242155520
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 120.0048348,
+      "atUtc": "2026-10-24T16:11:24.402Z",
+      "heap": {
+        "usedSize": 11704120,
+        "totalSize": 12697600,
+        "embedderHeapUsedSize": 6374008,
+        "backingStorageSize": 2078789
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18627800,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "8.335",
+        "fps": "35.8 fps · live",
+        "neural": "94 ticks/s",
+        "ratio": "0.094 s/s",
+        "batch": "439.3 ms · last batch",
+        "backlog": "111818 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "664",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":664,\"geometries\":188,\"textures\":3,\"particleCount\":664,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.385606
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.060361
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 165.310872
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.431689
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 23.248943
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.522098
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.039065
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81551360,
+          "PrivateMemorySize64": 38412288
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41431040,
+          "PrivateMemorySize64": 12988416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304903680,
+          "PrivateMemorySize64": 1242279936
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141021184,
+          "PrivateMemorySize64": 44105728
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119615488,
+          "PrivateMemorySize64": 243109888
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 150.00839069999998,
+      "atUtc": "2026-10-24T16:11:54.621Z",
+      "heap": {
+        "usedSize": 12988868,
+        "totalSize": 15581184,
+        "embedderHeapUsedSize": 4741616,
+        "backingStorageSize": 2078523
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18975048,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "10.447",
+        "fps": "35.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "427.9 ms · last batch",
+        "backlog": "139863 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "834",
+        "renderer": "{\"renderMs\":2.2999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":834,\"geometries\":188,\"textures\":3,\"particleCount\":834,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.42778
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.06043
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 204.730652
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.458064
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 28.121771
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.529636
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.039598
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80949248,
+          "PrivateMemorySize64": 36749312
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41431040,
+          "PrivateMemorySize64": 12988416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1299038208,
+          "PrivateMemorySize64": 1236205568
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141008896,
+          "PrivateMemorySize64": 44064768
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118706176,
+          "PrivateMemorySize64": 244187136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 180.0016604,
+      "atUtc": "2026-10-24T16:12:24.605Z",
+      "heap": {
+        "usedSize": 13092428,
+        "totalSize": 15581184,
+        "embedderHeapUsedSize": 4604776,
+        "backingStorageSize": 2078487
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18981312,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "12.559",
+        "fps": "36.0 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "410.9 ms · last batch",
+        "backlog": "167841 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,002",
+        "renderer": "{\"renderMs\":2.2999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":1002,\"geometries\":188,\"textures\":3,\"particleCount\":1002,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.476138
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.061023
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 243.799029
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.45879
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 33.010667
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.53703
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.040396
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80949248,
+          "PrivateMemorySize64": 36749312
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41472000,
+          "PrivateMemorySize64": 13111296
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1303293952,
+          "PrivateMemorySize64": 1239494656
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141082624,
+          "PrivateMemorySize64": 44060672
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119934976,
+          "PrivateMemorySize64": 242954240
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 210.00638260000002,
+      "atUtc": "2026-10-24T16:12:55.285Z",
+      "heap": {
+        "usedSize": 11327080,
+        "totalSize": 12697600,
+        "embedderHeapUsedSize": 4320504,
+        "backingStorageSize": 2078487
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18589248,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "14.095",
+        "fps": "36.0 fps · live",
+        "neural": "32 ticks/s",
+        "ratio": "0.032 s/s",
+        "batch": "858.8 ms · last batch",
+        "backlog": "196050 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,126",
+        "renderer": "{\"renderMs\":2.399999976158142,\"drawCalls\":376,\"triangles\":55070,\"points\":1126,\"geometries\":188,\"textures\":3,\"particleCount\":1126,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.526411
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.061076
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 277.947136
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.458847
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 38.63448
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.538763
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.040861
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80949248,
+          "PrivateMemorySize64": 36749312
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41426944,
+          "PrivateMemorySize64": 12984320
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1306177536,
+          "PrivateMemorySize64": 1243451392
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141090816,
+          "PrivateMemorySize64": 44060672
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118628352,
+          "PrivateMemorySize64": 241307648
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 240.00407620000001,
+      "atUtc": "2026-10-24T16:13:25.121Z",
+      "heap": {
+        "usedSize": 13057748,
+        "totalSize": 15581184,
+        "embedderHeapUsedSize": 4872416,
+        "backingStorageSize": 2077905
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18565856,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1087358683
+        }
+      ],
+      "dom": {
+        "time": "15.183",
+        "fps": "35.0 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "547.6 ms · last batch",
+        "backlog": "225286 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,214",
+        "renderer": "{\"renderMs\":3.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":1214,\"geometries\":188,\"textures\":3,\"particleCount\":1214,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.587182
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.062386
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 312.467299
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.460154
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 45.595949
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.543823
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.042183
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80949248,
+          "PrivateMemorySize64": 36749312
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41435136,
+          "PrivateMemorySize64": 13017088
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1311518720,
+          "PrivateMemorySize64": 1247248384
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141205504,
+          "PrivateMemorySize64": 44064768
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118784000,
+          "PrivateMemorySize64": 241393664
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 270.004048,
+      "atUtc": "2026-10-24T16:13:54.367Z",
+      "heap": {
+        "usedSize": 11359472,
+        "totalSize": 12959744,
+        "embedderHeapUsedSize": 4485184,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18581916,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "17.039",
+        "fps": "34.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "476.0 ms · last batch",
+        "backlog": "252980 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,360",
+        "renderer": "{\"renderMs\":2.399999976158142,\"drawCalls\":376,\"triangles\":55070,\"points\":1360,\"geometries\":188,\"textures\":3,\"particleCount\":1360,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.638536
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.062463
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 352.67202
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.460231
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 51.691528
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.546486
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.042814
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80949248,
+          "PrivateMemorySize64": 36749312
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 31891456,
+          "PrivateMemorySize64": 14905344
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41394176,
+          "PrivateMemorySize64": 12906496
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1306869760,
+          "PrivateMemorySize64": 1242669056
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141189120,
+          "PrivateMemorySize64": 44015616
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19378176,
+          "PrivateMemorySize64": 8060928
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118841344,
+          "PrivateMemorySize64": 241229824
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 300.0136704,
+      "atUtc": "2026-10-24T16:14:24.673Z",
+      "heap": {
+        "usedSize": 11380052,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4609728,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18639576,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "19.055",
+        "fps": "36.0 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "433.2 ms · last batch",
+        "backlog": "281172 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,522",
+        "renderer": "{\"renderMs\":1.7999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":1522,\"geometries\":188,\"textures\":3,\"particleCount\":1522,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.698517
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.063478
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 392.391087
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.461314
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 56.96289
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.572689
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.043874
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36831232
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32096256,
+          "PrivateMemorySize64": 15036416
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41615360,
+          "PrivateMemorySize64": 13111296
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1301680128,
+          "PrivateMemorySize64": 1237151744
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141770752,
+          "PrivateMemorySize64": 44179456
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19546112,
+          "PrivateMemorySize64": 8167424
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120520704,
+          "PrivateMemorySize64": 242868224
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 330.0100551,
+      "atUtc": "2026-10-24T16:14:54.422Z",
+      "heap": {
+        "usedSize": 11532596,
+        "totalSize": 12697600,
+        "embedderHeapUsedSize": 4406136,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18587232,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "21.167",
+        "fps": "35.1 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "429.4 ms · last batch",
+        "backlog": "308976 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,692",
+        "renderer": "{\"renderMs\":2.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":1692,\"geometries\":188,\"textures\":3,\"particleCount\":1692,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.744704
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.063541
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 431.461676
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.461385
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 61.958302
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.574258
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.044378
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36831232
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32096256,
+          "PrivateMemorySize64": 15036416
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41549824,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1301319680,
+          "PrivateMemorySize64": 1236484096
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141705216,
+          "PrivateMemorySize64": 44089344
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19546112,
+          "PrivateMemorySize64": 8167424
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120602624,
+          "PrivateMemorySize64": 242868224
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 360.00041230000005,
+      "atUtc": "2026-10-24T16:15:24.593Z",
+      "heap": {
+        "usedSize": 11618596,
+        "totalSize": 12959744,
+        "embedderHeapUsedSize": 4447472,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18585576,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "23.247",
+        "fps": "34.4 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "409.4 ms · last batch",
+        "backlog": "336922 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "1,858",
+        "renderer": "{\"renderMs\":2.0999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":1858,\"geometries\":188,\"textures\":3,\"particleCount\":1858,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.788765
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.064363
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 470.996445
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.46231
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 66.904011
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.576044
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.045357
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36831232
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32096256,
+          "PrivateMemorySize64": 15036416
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41574400,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1299976192,
+          "PrivateMemorySize64": 1234657280
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141737984,
+          "PrivateMemorySize64": 44101632
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19546112,
+          "PrivateMemorySize64": 8167424
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120537088,
+          "PrivateMemorySize64": 242868224
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 390.01009730000004,
+      "atUtc": "2026-10-24T16:15:54.622Z",
+      "heap": {
+        "usedSize": 12570132,
+        "totalSize": 14270464,
+        "embedderHeapUsedSize": 6508664,
+        "backingStorageSize": 2078545
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18668968,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "25.359",
+        "fps": "35.1 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "463.7 ms · last batch",
+        "backlog": "365037 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,026",
+        "renderer": "{\"renderMs\":2.7999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":2026,\"geometries\":188,\"textures\":3,\"particleCount\":2026,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.83289
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.064431
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 510.219532
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.462384
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 71.808712
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.586617
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.045854
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36831232
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32096256,
+          "PrivateMemorySize64": 15036416
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41574400,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1305726976,
+          "PrivateMemorySize64": 1240723456
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141758464,
+          "PrivateMemorySize64": 44064768
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19546112,
+          "PrivateMemorySize64": 8167424
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118755328,
+          "PrivateMemorySize64": 240451584
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 420.00355190000005,
+      "atUtc": "2026-10-24T16:16:24.597Z",
+      "heap": {
+        "usedSize": 11715532,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4356304,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18586500,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "27.407",
+        "fps": "36.0 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "468.6 ms · last batch",
+        "backlog": "392771 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,192",
+        "renderer": "{\"renderMs\":2.9000000059604645,\"drawCalls\":376,\"triangles\":55070,\"points\":2192,\"geometries\":188,\"textures\":3,\"particleCount\":2192,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.885717
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.065279
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 549.753216
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.463316
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 76.966564
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.595757
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.047017
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41525248,
+          "PrivateMemorySize64": 12902400
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1308643328,
+          "PrivateMemorySize64": 1243987968
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141737984,
+          "PrivateMemorySize64": 44003328
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8097792
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120508416,
+          "PrivateMemorySize64": 242794496
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 450.0111188,
+      "atUtc": "2026-10-24T16:16:54.778Z",
+      "heap": {
+        "usedSize": 13691464,
+        "totalSize": 16367616,
+        "embedderHeapUsedSize": 4743208,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18993004,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "29.391",
+        "fps": "35.4 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "450.3 ms · last batch",
+        "backlog": "420936 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,350",
+        "renderer": "{\"renderMs\":2.7999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":2350,\"geometries\":188,\"textures\":3,\"particleCount\":2350,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.933156
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.065346
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 590.421364
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.463397
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 82.597791
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.59728
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.047586
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41541632,
+          "PrivateMemorySize64": 12935168
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1312481280,
+          "PrivateMemorySize64": 1248509952
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141713408,
+          "PrivateMemorySize64": 43962368
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19550208,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119320576,
+          "PrivateMemorySize64": 241446912
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 480.00388929999997,
+      "atUtc": "2026-10-24T16:17:24.374Z",
+      "heap": {
+        "usedSize": 11795284,
+        "totalSize": 12959744,
+        "embedderHeapUsedSize": 4313552,
+        "backingStorageSize": 2077820
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18586520,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "31.439",
+        "fps": "34.8 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "437.7 ms · last batch",
+        "backlog": "448547 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,512",
+        "renderer": "{\"renderMs\":1.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":2512,\"geometries\":188,\"textures\":3,\"particleCount\":2512,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 4.979019
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.06622
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 629.378428
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.464394
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 87.596594
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.605835
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.048571
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41549824,
+          "PrivateMemorySize64": 12943360
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304817664,
+          "PrivateMemorySize64": 1239629824
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141725696,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19550208,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119459840,
+          "PrivateMemorySize64": 241553408
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 510.00707,
+      "atUtc": "2026-10-24T16:17:54.336Z",
+      "heap": {
+        "usedSize": 11817920,
+        "totalSize": 13484032,
+        "embedderHeapUsedSize": 4507544,
+        "backingStorageSize": 2077820
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18590000,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "33.519",
+        "fps": "36.4 fps · live",
+        "neural": "94 ticks/s",
+        "ratio": "0.094 s/s",
+        "batch": "409.7 ms · last batch",
+        "backlog": "476536 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,680",
+        "renderer": "{\"renderMs\":3.5,\"drawCalls\":376,\"triangles\":55070,\"points\":2680,\"geometries\":188,\"textures\":3,\"particleCount\":2680,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.02837
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.066286
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 668.574083
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.464457
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 92.613571
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.613112
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.049035
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41549824,
+          "PrivateMemorySize64": 12943360
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304543232,
+          "PrivateMemorySize64": 1240092672
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141721600,
+          "PrivateMemorySize64": 43966464
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19550208,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120578048,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 540.0117965999999,
+      "atUtc": "2026-10-24T16:18:24.748Z",
+      "heap": {
+        "usedSize": 13746216,
+        "totalSize": 16891904,
+        "embedderHeapUsedSize": 4756264,
+        "backingStorageSize": 2077837
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19075560,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "35.535",
+        "fps": "32.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "466.3 ms · last batch",
+        "backlog": "504835 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "2,840",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":2840,\"geometries\":188,\"textures\":3,\"particleCount\":2840,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.081459
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.066863
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 708.349492
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.465014
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 97.860698
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.622566
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.049792
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41533440,
+          "PrivateMemorySize64": 12902400
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1308827648,
+          "PrivateMemorySize64": 1244557312
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141742080,
+          "PrivateMemorySize64": 43974656
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19550208,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120516608,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 570.0099487,
+      "atUtc": "2026-10-24T16:18:54.376Z",
+      "heap": {
+        "usedSize": 11875652,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4404440,
+        "backingStorageSize": 2077837
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18590000,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "37.519",
+        "fps": "36.0 fps · live",
+        "neural": "95 ticks/s",
+        "ratio": "0.095 s/s",
+        "batch": "428.6 ms · last batch",
+        "backlog": "532569 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,000",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":3000,\"geometries\":188,\"textures\":3,\"particleCount\":3000,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.125477
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.066933
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 747.160967
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.465066
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 103.068796
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.623849
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.050362
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41549824,
+          "PrivateMemorySize64": 12935168
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1300307968,
+          "PrivateMemorySize64": 1234771968
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141737984,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19550208,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119427072,
+          "PrivateMemorySize64": 241541120
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 600.0091945,
+      "atUtc": "2026-10-24T16:19:24.651Z",
+      "heap": {
+        "usedSize": 11929108,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4764616,
+        "backingStorageSize": 2077912
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18665028,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1087358683
+        }
+      ],
+      "dom": {
+        "time": "39.471",
+        "fps": "37.0 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "464.1 ms · last batch",
+        "backlog": "560708 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,156",
+        "renderer": "{\"renderMs\":1.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":3156,\"geometries\":188,\"textures\":3,\"particleCount\":3156,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.180102
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.06801
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 786.671696
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.466166
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 108.323056
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.631014
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.051597
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81154048,
+          "PrivateMemorySize64": 36827136
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32137216,
+          "PrivateMemorySize64": 15032320
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41619456,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1303584768,
+          "PrivateMemorySize64": 1238962176
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141889536,
+          "PrivateMemorySize64": 44122112
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19587072,
+          "PrivateMemorySize64": 8163328
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119513088,
+          "PrivateMemorySize64": 241573888
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 630.0033026,
+      "atUtc": "2026-10-24T16:19:54.971Z",
+      "heap": {
+        "usedSize": 11845044,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4390640,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18684568,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "41.391",
+        "fps": "35.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "469.3 ms · last batch",
+        "backlog": "588788 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,310",
+        "renderer": "{\"renderMs\":1.800000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":3310,\"geometries\":188,\"textures\":3,\"particleCount\":3310,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.225896
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.068086
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 825.970889
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.466232
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 113.673184
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.631945
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.052023
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81154048,
+          "PrivateMemorySize64": 36827136
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32137216,
+          "PrivateMemorySize64": 15032320
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41619456,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1305710592,
+          "PrivateMemorySize64": 1240219648
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141815808,
+          "PrivateMemorySize64": 44048384
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19587072,
+          "PrivateMemorySize64": 8163328
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 118824960,
+          "PrivateMemorySize64": 240414720
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 660.0014495,
+      "atUtc": "2026-10-24T16:20:24.560Z",
+      "heap": {
+        "usedSize": 11930416,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4390096,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18590736,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "43.311",
+        "fps": "36.1 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "454.3 ms · last batch",
+        "backlog": "616931 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,464",
+        "renderer": "{\"renderMs\":3.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":3464,\"geometries\":188,\"textures\":3,\"particleCount\":3464,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.272762
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.068575
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 865.277555
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.466808
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 119.066467
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.633535
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.052827
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81154048,
+          "PrivateMemorySize64": 36827136
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32137216,
+          "PrivateMemorySize64": 15032320
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41619456,
+          "PrivateMemorySize64": 12976128
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304817664,
+          "PrivateMemorySize64": 1239474176
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141815808,
+          "PrivateMemorySize64": 44048384
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19587072,
+          "PrivateMemorySize64": 8163328
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119328768,
+          "PrivateMemorySize64": 241115136
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 690.0153293999999,
+      "atUtc": "2026-10-24T16:20:54.570Z",
+      "heap": {
+        "usedSize": 11937288,
+        "totalSize": 14008320,
+        "embedderHeapUsedSize": 4653392,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18592476,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "45.007",
+        "fps": "36.4 fps · live",
+        "neural": "32 ticks/s",
+        "ratio": "0.032 s/s",
+        "batch": "552.0 ms · last batch",
+        "backlog": "645087 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,600",
+        "renderer": "{\"renderMs\":4.199999988079071,\"drawCalls\":376,\"triangles\":55070,\"points\":3600,\"geometries\":188,\"textures\":3,\"particleCount\":3600,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.32277
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.069323
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 904.353813
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.46755
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 124.845828
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.635056
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.053885
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81137664,
+          "PrivateMemorySize64": 36794368
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32120832,
+          "PrivateMemorySize64": 14999552
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41578496,
+          "PrivateMemorySize64": 12902400
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1316831232,
+          "PrivateMemorySize64": 1252790272
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141770752,
+          "PrivateMemorySize64": 43941888
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19574784,
+          "PrivateMemorySize64": 8130560
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120434688,
+          "PrivateMemorySize64": 242794496
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 720.0047555,
+      "atUtc": "2026-10-24T16:21:24.466Z",
+      "heap": {
+        "usedSize": 11948704,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4363528,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18786808,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "46.479",
+        "fps": "35.7 fps · live",
+        "neural": "62 ticks/s",
+        "ratio": "0.062 s/s",
+        "batch": "543.3 ms · last batch",
+        "backlog": "673475 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,716",
+        "renderer": "{\"renderMs\":2.699999988079071,\"drawCalls\":376,\"triangles\":55070,\"points\":3716,\"geometries\":188,\"textures\":3,\"particleCount\":3716,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.383114
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.070254
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 943.67537
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.468599
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 131.138226
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.636946
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.055108
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81137664,
+          "PrivateMemorySize64": 36794368
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32120832,
+          "PrivateMemorySize64": 14999552
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41578496,
+          "PrivateMemorySize64": 12902400
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1313771520,
+          "PrivateMemorySize64": 1249112064
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141766656,
+          "PrivateMemorySize64": 43937792
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19574784,
+          "PrivateMemorySize64": 8130560
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120778752,
+          "PrivateMemorySize64": 242802688
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 750.0109597,
+      "atUtc": "2026-10-24T16:21:54.499Z",
+      "heap": {
+        "usedSize": 11953760,
+        "totalSize": 14270464,
+        "embedderHeapUsedSize": 4552544,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18590688,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687623
+        }
+      ],
+      "dom": {
+        "time": "48.335",
+        "fps": "36.0 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "454.4 ms · last batch",
+        "backlog": "701703 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "3,864",
+        "renderer": "{\"renderMs\":1.699999988079071,\"drawCalls\":376,\"triangles\":55070,\"points\":3864,\"geometries\":188,\"textures\":3,\"particleCount\":3864,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.431077
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.070325
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 983.567513
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.468672
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 136.752925
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.637829
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.0556
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81137664,
+          "PrivateMemorySize64": 36794368
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32120832,
+          "PrivateMemorySize64": 14999552
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41578496,
+          "PrivateMemorySize64": 12902400
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1307619328,
+          "PrivateMemorySize64": 1243189248
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141766656,
+          "PrivateMemorySize64": 43937792
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19574784,
+          "PrivateMemorySize64": 8130560
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120459264,
+          "PrivateMemorySize64": 242802688
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 780.0093781999999,
+      "atUtc": "2026-10-24T16:22:24.656Z",
+      "heap": {
+        "usedSize": 12898804,
+        "totalSize": 15056896,
+        "embedderHeapUsedSize": 6565960,
+        "backingStorageSize": 2078545
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18582920,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1087358683
+        }
+      ],
+      "dom": {
+        "time": "50.255",
+        "fps": "36.4 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "437.3 ms · last batch",
+        "backlog": "730162 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,018",
+        "renderer": "{\"renderMs\":2.0999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":4018,\"geometries\":188,\"textures\":3,\"particleCount\":4018,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.490224
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.07083
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1023.383349
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.46926
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 142.276337
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.654841
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.056404
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81137664,
+          "PrivateMemorySize64": 36794368
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32120832,
+          "PrivateMemorySize64": 14999552
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41607168,
+          "PrivateMemorySize64": 12943360
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304268800,
+          "PrivateMemorySize64": 1239990272
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141828096,
+          "PrivateMemorySize64": 43966464
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19574784,
+          "PrivateMemorySize64": 8130560
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120455168,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 810.0072642,
+      "atUtc": "2026-10-24T16:22:54.695Z",
+      "heap": {
+        "usedSize": 12005432,
+        "totalSize": 13484032,
+        "embedderHeapUsedSize": 4425352,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19050936,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "52.143",
+        "fps": "35.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "452.8 ms · last batch",
+        "backlog": "758195 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,170",
+        "renderer": "{\"renderMs\":3.399999976158142,\"drawCalls\":376,\"triangles\":55070,\"points\":4170,\"geometries\":188,\"textures\":3,\"particleCount\":4170,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.533506
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.071089
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1062.746884
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.469504
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 147.538946
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.656158
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.05707
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41607168,
+          "PrivateMemorySize64": 12943360
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1306812416,
+          "PrivateMemorySize64": 1241907200
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141832192,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19558400,
+          "PrivateMemorySize64": 8097792
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119312384,
+          "PrivateMemorySize64": 241086464
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 840.0147155,
+      "atUtc": "2026-10-24T16:23:24.670Z",
+      "heap": {
+        "usedSize": 12902204,
+        "totalSize": 14794752,
+        "embedderHeapUsedSize": 6363200,
+        "backingStorageSize": 2078545
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18565440,
+          "totalSize": 19402752,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "54.063",
+        "fps": "35.1 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "464.2 ms · last batch",
+        "backlog": "786340 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,324",
+        "renderer": "{\"renderMs\":2.7999999821186066,\"drawCalls\":376,\"triangles\":55070,\"points\":4324,\"geometries\":188,\"textures\":3,\"particleCount\":4324,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.58205
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.072047
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1101.99846
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.470476
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 152.722826
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.658034
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.058179
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41607168,
+          "PrivateMemorySize64": 12943360
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1310076928,
+          "PrivateMemorySize64": 1245302784
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141832192,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119316480,
+          "PrivateMemorySize64": 241545216
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 870.0050079999999,
+      "atUtc": "2026-10-24T16:23:54.556Z",
+      "heap": {
+        "usedSize": 12919060,
+        "totalSize": 15056896,
+        "embedderHeapUsedSize": 6375792,
+        "backingStorageSize": 2078545
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18567308,
+          "totalSize": 19402752,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "55.951",
+        "fps": "36.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "474.3 ms · last batch",
+        "backlog": "814355 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,474",
+        "renderer": "{\"renderMs\":2.300000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":4474,\"geometries\":188,\"textures\":3,\"particleCount\":4474,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.636103
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.072107
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1141.127572
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.470536
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 157.98987
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.676338
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.058619
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 81121280,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41611264,
+          "PrivateMemorySize64": 12947456
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1303916544,
+          "PrivateMemorySize64": 1238925312
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141828096,
+          "PrivateMemorySize64": 43966464
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119369728,
+          "PrivateMemorySize64": 241508352
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 899.9989238,
+      "atUtc": "2026-10-24T16:24:24.558Z",
+      "heap": {
+        "usedSize": 12943812,
+        "totalSize": 15056896,
+        "embedderHeapUsedSize": 6457472,
+        "backingStorageSize": 2078545
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18650232,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "57.807",
+        "fps": "37.4 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "459.1 ms · last batch",
+        "backlog": "842505 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,624",
+        "renderer": "{\"renderMs\":3.5999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":4624,\"geometries\":188,\"textures\":3,\"particleCount\":4624,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.687076
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.072605
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1180.342135
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.471082
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 163.35469
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.677844
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.059413
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80941056,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41611264,
+          "PrivateMemorySize64": 12947456
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1301749760,
+          "PrivateMemorySize64": 1238536192
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141967360,
+          "PrivateMemorySize64": 44044288
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120451072,
+          "PrivateMemorySize64": 242786304
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 930.0071568999999,
+      "atUtc": "2026-10-24T16:24:54.503Z",
+      "heap": {
+        "usedSize": 12090288,
+        "totalSize": 13221888,
+        "embedderHeapUsedSize": 4451528,
+        "backingStorageSize": 2077876
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18568804,
+          "totalSize": 19402752,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "59.727",
+        "fps": "33.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "447.2 ms · last batch",
+        "backlog": "870497 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,776",
+        "renderer": "{\"renderMs\":2.100000023841858,\"drawCalls\":376,\"triangles\":55070,\"points\":4776,\"geometries\":188,\"textures\":3,\"particleCount\":4776,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.731378
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.072668
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1219.705441
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.471149
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 168.510975
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.678849
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.059838
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80941056,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41611264,
+          "PrivateMemorySize64": 12947456
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1302253568,
+          "PrivateMemorySize64": 1238847488
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141967360,
+          "PrivateMemorySize64": 44044288
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120475648,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 960.0007866,
+      "atUtc": "2026-10-24T16:25:24.619Z",
+      "heap": {
+        "usedSize": 12095500,
+        "totalSize": 12959744,
+        "embedderHeapUsedSize": 4940736,
+        "backingStorageSize": 2081920
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18638512,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1087358678
+        }
+      ],
+      "dom": {
+        "time": "61.615",
+        "fps": "35.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "430.7 ms · last batch",
+        "backlog": "898599 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "4,989",
+        "renderer": "{\"renderMs\":2,\"drawCalls\":376,\"triangles\":55070,\"points\":4989,\"geometries\":188,\"textures\":3,\"particleCount\":4989,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.779028
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.073479
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1259.252934
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.472129
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 173.683773
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.680731
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.060864
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80629760,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41611264,
+          "PrivateMemorySize64": 12947456
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1296101376,
+          "PrivateMemorySize64": 1232273408
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141893632,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119332864,
+          "PrivateMemorySize64": 241082368
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 990.0065475,
+      "atUtc": "2026-10-24T16:25:54.784Z",
+      "heap": {
+        "usedSize": 12005180,
+        "totalSize": 14008320,
+        "embedderHeapUsedSize": 4411584,
+        "backingStorageSize": 2082101
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18649980,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "63.535",
+        "fps": "35.0 fps · live",
+        "neural": "32 ticks/s",
+        "ratio": "0.032 s/s",
+        "batch": "514.3 ms · last batch",
+        "backlog": "926887 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,151",
+        "renderer": "{\"renderMs\":3,\"drawCalls\":376,\"triangles\":55070,\"points\":5151,\"geometries\":188,\"textures\":3,\"particleCount\":5151,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.831945
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.073546
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1298.934826
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.472194
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 178.970773
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.694747
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.061308
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80629760,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41611264,
+          "PrivateMemorySize64": 12984320
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304887296,
+          "PrivateMemorySize64": 1241456640
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141893632,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119382016,
+          "PrivateMemorySize64": 241541120
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1020.0145349999999,
+      "atUtc": "2026-10-24T16:26:24.886Z",
+      "heap": {
+        "usedSize": 13916924,
+        "totalSize": 16105472,
+        "embedderHeapUsedSize": 4761472,
+        "backingStorageSize": 2082101
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19166652,
+          "totalSize": 20189184,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "65.295",
+        "fps": "34.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "482.8 ms · last batch",
+        "backlog": "955161 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,334",
+        "renderer": "{\"renderMs\":2.800000011920929,\"drawCalls\":376,\"triangles\":55070,\"points\":5334,\"geometries\":188,\"textures\":3,\"particleCount\":5334,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.882368
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.07411
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1339.120866
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.472775
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 184.635705
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.696777
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.062168
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80629760,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41607168,
+          "PrivateMemorySize64": 12980224
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1307971584,
+          "PrivateMemorySize64": 1246064640
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141885440,
+          "PrivateMemorySize64": 43962368
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119353344,
+          "PrivateMemorySize64": 241078272
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1050.0150962,
+      "atUtc": "2026-10-24T16:26:54.852Z",
+      "heap": {
+        "usedSize": 14099960,
+        "totalSize": 16891904,
+        "embedderHeapUsedSize": 4873640,
+        "backingStorageSize": 2082137
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19052928,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "67.151",
+        "fps": "36.1 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "468.4 ms · last batch",
+        "backlog": "983222 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,511",
+        "renderer": "{\"renderMs\":2,\"drawCalls\":376,\"triangles\":55070,\"points\":5511,\"geometries\":188,\"textures\":3,\"particleCount\":5511,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.930361
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.074172
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1378.886187
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.472847
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 190.218734
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.698075
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.062641
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80621568,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41615360,
+          "PrivateMemorySize64": 12988416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1309614080,
+          "PrivateMemorySize64": 1246306304
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141893632,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 119386112,
+          "PrivateMemorySize64": 241537024
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1080.0088187,
+      "atUtc": "2026-10-24T16:27:25.063Z",
+      "heap": {
+        "usedSize": 14045872,
+        "totalSize": 17940480,
+        "embedderHeapUsedSize": 4894728,
+        "backingStorageSize": 2082101
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 19053800,
+          "totalSize": 20189184,
+          "embedderHeapUsedSize": 449424,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "69.167",
+        "fps": "34.1 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "483.9 ms · last batch",
+        "backlog": "1011204 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,673",
+        "renderer": "{\"renderMs\":2.4000000059604645,\"drawCalls\":376,\"triangles\":55070,\"points\":5673,\"geometries\":188,\"textures\":3,\"particleCount\":5673,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 5.979918
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.074971
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1418.635124
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.473703
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 195.767175
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.699826
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.063717
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80621568,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41615360,
+          "PrivateMemorySize64": 12988416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1309687808,
+          "PrivateMemorySize64": 1246683136
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141893632,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120483840,
+          "PrivateMemorySize64": 242790400
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1110.0065531000002,
+      "atUtc": "2026-10-24T16:27:54.411Z",
+      "heap": {
+        "usedSize": 12325600,
+        "totalSize": 14270464,
+        "embedderHeapUsedSize": 4495600,
+        "backingStorageSize": 2082138
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18650576,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "71.055",
+        "fps": "36.7 fps · live",
+        "neural": "63 ticks/s",
+        "ratio": "0.063 s/s",
+        "batch": "417.6 ms · last batch",
+        "backlog": "1038917 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,822",
+        "renderer": "{\"renderMs\":2.5,\"drawCalls\":376,\"triangles\":55070,\"points\":5822,\"geometries\":188,\"textures\":3,\"particleCount\":5822,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 6.022962
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.075041
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1457.839468
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.473777
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 200.981466
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.700648
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.064176
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80605184,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41615360,
+          "PrivateMemorySize64": 12988416
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1304780800,
+          "PrivateMemorySize64": 1241133056
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141893632,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120430592,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1140.0094434,
+      "atUtc": "2026-10-24T16:28:24.459Z",
+      "heap": {
+        "usedSize": 12167124,
+        "totalSize": 14008320,
+        "embedderHeapUsedSize": 5200112,
+        "backingStorageSize": 2082138
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18636920,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 27024,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "72.943",
+        "fps": "34.4 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "455.2 ms · last batch",
+        "backlog": "1067216 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "5,974",
+        "renderer": "{\"renderMs\":2.0999999940395355,\"drawCalls\":376,\"triangles\":55070,\"points\":5974,\"geometries\":188,\"textures\":3,\"particleCount\":5974,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 6.076982
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.075526
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1497.40556
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.474327
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 206.273243
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.710379
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.06479
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80605184,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41598976,
+          "PrivateMemorySize64": 12918784
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1312301056,
+          "PrivateMemorySize64": 1249304576
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141881344,
+          "PrivateMemorySize64": 43937792
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120483840,
+          "PrivateMemorySize64": 242765824
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1170.0097933,
+      "atUtc": "2026-10-24T16:28:54.713Z",
+      "heap": {
+        "usedSize": 12200648,
+        "totalSize": 13746176,
+        "embedderHeapUsedSize": 4501888,
+        "backingStorageSize": 2082138
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18707420,
+          "totalSize": 19927040,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "74.863",
+        "fps": "35.7 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "465.1 ms · last batch",
+        "backlog": "1095605 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "6,156",
+        "renderer": "{\"renderMs\":1.9000000059604645,\"drawCalls\":376,\"triangles\":55070,\"points\":6156,\"geometries\":188,\"textures\":3,\"particleCount\":6156,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 6.120901
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.075596
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1537.044048
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.474389
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 211.400522
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.71162
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.065472
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80596992,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41615360,
+          "PrivateMemorySize64": 12951552
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1309569024,
+          "PrivateMemorySize64": 1246445568
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141897728,
+          "PrivateMemorySize64": 43970560
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120512512,
+          "PrivateMemorySize64": 242798592
+        }
+      ]
+    },
+    {
+      "elapsedSeconds": 1200.0097735000002,
+      "atUtc": "2026-10-24T16:29:24.420Z",
+      "heap": {
+        "usedSize": 13171696,
+        "totalSize": 16105472,
+        "embedderHeapUsedSize": 6520872,
+        "backingStorageSize": 2082807
+      },
+      "workers": [
+        {
+          "targetId": "6D295540FBB2B0376555C6C10087C3FC",
+          "usedSize": 18650492,
+          "totalSize": 19664896,
+          "embedderHeapUsedSize": 325216,
+          "backingStorageSize": 1085687618
+        }
+      ],
+      "dom": {
+        "time": "77.039",
+        "fps": "36.0 fps · live",
+        "neural": "64 ticks/s",
+        "ratio": "0.064 s/s",
+        "batch": "336.0 ms · last batch",
+        "backlog": "1123170 ms",
+        "status": "Pair placed with separate brains, sex cues and a lamp. Press Run to observe the neural response.",
+        "specimens": "4 specimens",
+        "badge": "SCIENTIFIC — full connectome, assumptions active (see Assumptions panel).",
+        "parcels": "6,370",
+        "renderer": "{\"renderMs\":2,\"drawCalls\":376,\"triangles\":55070,\"points\":6370,\"geometries\":188,\"textures\":3,\"particleCount\":6370,\"flyCount\":4,\"vendor\":\"WebKit\",\"renderer\":\"WebKit WebGL\",\"renderQuality\":\"high\",\"pixelRatio\":1,\"shadows\":true,\"qualityChanges\":0,\"qualityReason\":\"Initial rendering quality\"}",
+        "study": null,
+        "longTasks": {
+          "count": 3,
+          "durationMs": 484,
+          "maxMs": 265
+        }
+      },
+      "processInfo": [
+        {
+          "type": "browser",
+          "id": 25280,
+          "cpuTime": 6.168604
+        },
+        {
+          "type": "renderer",
+          "id": 9872,
+          "cpuTime": 0.076344
+        },
+        {
+          "type": "renderer",
+          "id": 25248,
+          "cpuTime": 1576.25545
+        },
+        {
+          "type": "renderer",
+          "id": 3500,
+          "cpuTime": 0.47516
+        },
+        {
+          "type": "GPU",
+          "id": 34324,
+          "cpuTime": 216.343511
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "id": 12624,
+          "cpuTime": 0.713293
+        },
+        {
+          "type": "storage.mojom.StorageService",
+          "id": 31728,
+          "cpuTime": 0.066362
+        }
+      ],
+      "memory": [
+        {
+          "Id": 3500,
+          "WorkingSet64": 80580608,
+          "PrivateMemorySize64": 36761600
+        },
+        {
+          "Id": 9872,
+          "WorkingSet64": 32104448,
+          "PrivateMemorySize64": 14966784
+        },
+        {
+          "Id": 12624,
+          "WorkingSet64": 41623552,
+          "PrivateMemorySize64": 12959744
+        },
+        {
+          "Id": 25248,
+          "WorkingSet64": 1313595392,
+          "PrivateMemorySize64": 1249677312
+        },
+        {
+          "Id": 25280,
+          "WorkingSet64": 141901824,
+          "PrivateMemorySize64": 43974656
+        },
+        {
+          "Id": 31728,
+          "WorkingSet64": 19554304,
+          "PrivateMemorySize64": 8093696
+        },
+        {
+          "Id": 34324,
+          "WorkingSet64": 120430592,
+          "PrivateMemorySize64": 242786304
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "workerClosures": [],
+  "checks": {
+    "fullDuration": true,
+    "independentBrains": true,
+    "workerAlive": true,
+    "noErrors": true,
+    "pageHeapBound": true,
+    "workerHeapBound": true,
+    "workerBackingBound": true,
+    "noSustainedFPSDegradation": true,
+    "renderTarget": true,
+    "sourceStable": true
+  },
+  "passed": true,
+  "runStartedUtc": "2026-10-24T16:09:23.734Z",
+  "actualWallSeconds": 1200.6898414,
+  "metrics": {
+    "pageHeapGrowth": 720201.8181818184,
+    "workerHeapGrowth": 96418.9090909101,
+    "workerBackingGrowth": -5,
+    "earlyFPS": 35.31818181818182,
+    "lateFPS": 35.40909090909091,
+    "lateEarlyFPSRatio": 1.0025740025740024,
+    "minFPS": 32.7
+  },
+  "finishedUtc": "2026-10-24T16:29:24.877Z",
+  "sourceStable": true
+}

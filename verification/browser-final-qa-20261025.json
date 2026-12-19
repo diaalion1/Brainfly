@@ -1,0 +1,157 @@
+{
+  "startedUtc": "2026-10-24T21:06:53.775Z",
+  "results": [
+    {
+      "mode": "SANDBOX",
+      "checks": {
+        "objectCrush": true,
+        "flyCrush": true,
+        "communicationObserved": true,
+        "allBrainReplay": true,
+        "readOnlyPlayback": true,
+        "restartReplay": true,
+        "tamperRejected": true
+      },
+      "objectCrush": {
+        "before": "barrier:1: 0.60 × 2.00 × 4.00 mm · physical mesh/collider extents.",
+        "after": "barrier:1: 0.60 × 0.20 × 4.00 mm · physical mesh/collider extents."
+      },
+      "communicationChannels": {
+        "chemical": 328,
+        "acoustic": 334,
+        "visual": 0,
+        "airflow": 0
+      },
+      "communicationPath": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-final-qa-20261025-SANDBOX-communication.json",
+      "recording": {
+        "path": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-final-qa-20261025-SANDBOX-recording.json",
+        "frames": 21,
+        "captureFPS": 12.903225806451612,
+        "truncated": false,
+        "stopReason": null,
+        "checkedFrames": [
+          0,
+          10,
+          20
+        ],
+        "neuronsPerBrain": 4096,
+        "brains": 3
+      },
+      "inspector": "fly:1 · 4,096 stored neurons · local tick 3062 (3062.00 neural ms) · neuron 4095: 4096. Membrane -52.000 mV · synaptic 0.000 mV · rate 0.00 Hz · cumulative spikes 0 · last spike never · no spike at snapshot · refractory until 0.00 ms · input 0.000 nA. Complete changed weights: 0. Motors: forward 0.000, lateral 0.000, yaw 0.000, lift 0.000, wingLeft 0.000, wingRight 0.000, proboscis 0.000, reproductive 0.000. Stored observation only; no live brain is stepped.",
+      "layout": [
+        {
+          "width": 320,
+          "client": 320,
+          "scroll": 320
+        },
+        {
+          "width": 390,
+          "client": 390,
+          "scroll": 390
+        },
+        {
+          "width": 768,
+          "client": 768,
+          "scroll": 768
+        },
+        {
+          "width": 1440,
+          "client": 1440,
+          "scroll": 1440
+        }
+      ]
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "checks": {
+        "objectCrush": true,
+        "flyCrush": true,
+        "communicationObserved": true,
+        "allBrainReplay": true,
+        "readOnlyPlayback": true,
+        "restartReplay": true,
+        "tamperRejected": true
+      },
+      "objectCrush": {
+        "before": "barrier:1: 0.60 × 2.00 × 4.00 mm · physical mesh/collider extents.",
+        "after": "barrier:1: 0.60 × 0.20 × 4.00 mm · physical mesh/collider extents."
+      },
+      "communicationChannels": {
+        "chemical": 14,
+        "acoustic": 18,
+        "visual": 0,
+        "airflow": 3
+      },
+      "communicationPath": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-final-qa-20261025-SCIENTIFIC-communication.json",
+      "recording": {
+        "path": "C:\\Users\\USER\\Documents\\Codex\\2026-10-21\\you-are-building-the-project-described-2\\work\\brainfly\\LOGS\\browser-final-qa-20261025-SCIENTIFIC-recording.json",
+        "frames": 2,
+        "captureFPS": 1.1996161228406905,
+        "truncated": false,
+        "stopReason": null,
+        "checkedFrames": [
+          0,
+          1
+        ],
+        "neuronsPerBrain": 139255,
+        "brains": 3
+      },
+      "inspector": "fly:1 · 139,255 stored neurons · local tick 334 (334.00 neural ms) · neuron 139254: 720575940661339777. Membrane -52.000 mV · synaptic 0.000 mV · rate 0.00 Hz · cumulative spikes 0 · last spike never · no spike at snapshot · refractory until 0.00 ms · input 0.000 nA. Complete changed weights: 0. Motors: forward 0.000, lateral 0.000, yaw 0.000, lift 0.000, wingLeft 0.000, wingRight 0.000, proboscis 0.000, reproductive 0.000. Stored observation only; no live brain is stepped.",
+      "layout": [
+        {
+          "width": 320,
+          "client": 320,
+          "scroll": 320
+        },
+        {
+          "width": 390,
+          "client": 390,
+          "scroll": 390
+        },
+        {
+          "width": 768,
+          "client": 768,
+          "scroll": 768
+        },
+        {
+          "width": 1440,
+          "client": 1440,
+          "scroll": 1440
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "network": {
+    "blocked": [],
+    "urls": [
+      "http://127.0.0.1:4176/",
+      "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+      "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+      "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+      "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+      "http://127.0.0.1:4176/",
+      "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+      "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+      "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+      "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+      "http://127.0.0.1:4176/",
+      "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+      "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+      "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+      "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js",
+      "http://127.0.0.1:4176/data/fafb-783/manifest.json",
+      "http://127.0.0.1:4176/data/fafb-783/graph.bin",
+      "http://127.0.0.1:4176/data/fafb-783/annotations.json",
+      "http://127.0.0.1:4176/data/fafb-783/regions-manifest.json",
+      "http://127.0.0.1:4176/data/fafb-783/regions.json",
+      "http://127.0.0.1:4176/",
+      "http://127.0.0.1:4176/assets/index-BSb1oXYL.js",
+      "http://127.0.0.1:4176/assets/app-DNdy86V5.js",
+      "http://127.0.0.1:4176/assets/app-DB40u7Kx.css",
+      "http://127.0.0.1:4176/assets/brain.worker-CnaP1VAa.js"
+    ]
+  },
+  "passed": true,
+  "finishedUtc": "2026-10-24T21:07:35.618Z"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "brainfly-foundations",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "audit:source": "node scripts/audit.mjs",
+    "audit:neural-path": "node scripts/audit-neural-path.mjs",
+    "audit:memory": "node scripts/audit-memory.mjs",
+    "check": "npm run typecheck && npm test && npm run audit:source && npm run audit:memory && npm run audit:neural-path && npm run build",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "cannon-es": "0.20.0",
+    "three": "0.186.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/three": "0.186.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  }
+}

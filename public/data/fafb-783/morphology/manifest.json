@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "status": "validated full original archive; explicit per-graph-neuron coverage",
+  "validatedAt": "2026-10-23T20:47:12.674238+00:00",
+  "durationSeconds": 121.60899999999674,
+  "source": {
+    "url": "https://zenodo.org/records/10877326/files/sk_lod1_783_healed_ds2.parquet?download=1",
+    "doi": "10.5281/zenodo.10877326",
+    "license": "CC-BY-4.0",
+    "file": "sk_lod1_783_healed_ds2.parquet",
+    "bytes": 5355543468,
+    "md5": "a4c104776f33ec539ef859064c4de3df",
+    "sha256": "c83e95a672f466cead5c3bc3e295280a6003e6d63ec6c777e53603c056feb6a8",
+    "description": "Published healed LOD1-mesh skeletons,2xdownsampled; nm; not raw meshes or reconstructed physiology"
+  },
+  "graphSha256": "bb272f802b6226c35d394683439dc3bb9919e7318f9446ac61ea67fb7b0b266c",
+  "sourceNeuronCount": 139273,
+  "sourceNodeRows": 268281651,
+  "graphNeuronCount": 139255,
+  "coveredGraphNeurons": 139255,
+  "missingGraphNeuronIds": [],
+  "extraSourceNeuronIds": [
+    "720575940590515268",
+    "720575940591418150",
+    "720575940614621480",
+    "720575940616155865",
+    "720575940616922310",
+    "720575940620374438",
+    "720575940621018608",
+    "720575940621901409",
+    "720575940622539802",
+    "720575940623277155",
+    "720575940624606645",
+    "720575940626502824",
+    "720575940627807577",
+    "720575940634622371",
+    "720575940634696417",
+    "720575940638727502",
+    "720575940644766368",
+    "720575940655895201"
+  ],
+  "neuronsWithMultipleRoots": 0,
+  "checks": [
+    "complete original byte size/MD5/SHA256",
+    "all source rows decoded",
+    "every coordinate/radius finite, radius nonnegative",
+    "node IDs unique per neuron",
+    "every nonroot parent exists in the same neuron",
+    "all components acyclic",
+    "source row contiguity",
+    "exact graph-ID intersection; absent IDs explicitly false"
+  ],
+  "index": {
+    "file": "index.json",
+    "bytes": 29152797,
+    "sha256": "933e4f8eb9213fd6281933d5e9de36858c9167119d0f82a445d3e5f12de8ac95"
+  },
+  "geometry": {
+    "packed": true,
+    "binaryFile": "swc-783-full.bin",
+    "nodeBytes": 24,
+    "bytes": 6438759624,
+    "sha256": "e07c35e022849607509986a7f60e2d7d791249b615a295b08b37aa59dd0a4bce",
+    "layout": [
+      "node_id:i32",
+      "parent_id:i32(-1root)",
+      "x:f32nm",
+      "y:f32nm",
+      "z:f32nm",
+      "radius:i32nm"
+    ]
+  },
+  "limitations": [
+    "Index-only installation is not browser geometry loading or a morphology viewer.",
+    "Point-neuron LIF dynamics remain unchanged; morphology is not used for electrical simulation.",
+    "Missing graph-neuron skeletons are missing source coverage, never fabricated geometry.",
+    "Source downsampling/healing is retained and not presented as original full-resolution anatomy."
+  ]
+}

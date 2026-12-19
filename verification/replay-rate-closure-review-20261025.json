@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "reviewedUtc": "2026-10-24T21:10:26.1921148Z",
+  "passed": true,
+  "interpretation": "Reached measured 60.0 stored frames/s and 60.0 display fps in bounded quiet two-brain recordings, with live simulation paused. Capture rates differ. These measurements do not certify every active full-brain recording can play at 60fps.",
+  "sandbox": {
+    "raw": "integrated-replay-rate-20261025.json",
+    "rawParentPassed": false,
+    "rawParentFailure": "SCIENTIFIC open-replay exceeded the harness 30 second click timeout; SANDBOX row completed successfully.",
+    "achievedFPS": 60,
+    "capturedFrames": 134,
+    "captureFPS": 13.9,
+    "displayFPS": 60,
+    "livePaused": true
+  },
+  "scientific": {
+    "raw": "integrated-replay-rate-scientific-review-20261025.json",
+    "passed": true,
+    "achievedFPS": 60,
+    "capturedFrames": 130,
+    "captureFPS": 4.9855072463768115,
+    "displayFPS": 60,
+    "livePaused": true,
+    "loadAndValidationSeconds": 32.90992969999999,
+    "sourceStable": true
+  },
+  "limitation": "Full-neural import validates every stored frame synchronously. This 12,059,064-byte,130-frame,two-full-brain recording took32.91seconds to load/validate; UI may be unresponsive during that interval. Earlier harness timeout is retained, not recast as a passing run."
+}

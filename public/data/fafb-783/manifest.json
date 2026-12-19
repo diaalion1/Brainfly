@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "release": "FlyWire FAFB 783 (2024), Zenodo 10676866 / 783.0",
+  "scope": "full-proofread-fafb-783",
+  "graphFile": "graph.bin",
+  "sha256": "bb272f802b6226c35d394683439dc3bb9919e7318f9446ac61ea67fb7b0b266c",
+  "bytes": 122701831,
+  "neuronCount": 139255,
+  "edgeCount": 15091983,
+  "synapseSites": 54492922,
+  "annotationsFile": "annotations.json",
+  "annotationsSha256": "14e21c70300113e26d68f0a8c7269d6572f97bfba614276a832e01e120db5a37",
+  "annotationsBytes": 16387047,
+  "annotationNeuronCount": 139255,
+  "license": "CC-BY-4.0",
+  "sources": [
+    {
+      "file": "proofread_connections_783.feather",
+      "url": "https://zenodo.org/records/10676866/files/proofread_connections_783.feather?download=1",
+      "bytes": 852022274,
+      "md5": "f48f972d262323a102aed49af1396b8a",
+      "sha256": "24f960ae3e7d4f8cd30db3b62e99fb5179cc3d1e76d8c155bfb441e9737d3faf",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "file": "proofread_root_ids_783.npy",
+      "url": "https://zenodo.org/records/10676866/files/proofread_root_ids_783.npy?download=1",
+      "bytes": 1114168,
+      "md5": "e0e6c19732fd8c7a4e39a2d170105421",
+      "sha256": "7c7b7e818e9232e5ab64793d52ba20574dbe9da3a6509fbc74193b0f259a01be",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "file": "Supplemental_file1_neuron_annotations.v2.1.0.tsv",
+      "url": "https://raw.githubusercontent.com/flyconnectome/flywire_annotations/ebd66db2596fcc39c6950fb54ea3efa00f7fe8a0/supplemental_files/Supplemental_file1_neuron_annotations.tsv",
+      "bytes": 27015208,
+      "sha256": "30be6c73975a70c56d930e27911f36455d3886e15abf383b78edd2a5d679e0b6",
+      "release": "v2.1.0 (2024-07-30; publication annotations)",
+      "commit": "ebd66db2596fcc39c6950fb54ea3efa00f7fe8a0",
+      "license": "CC-BY-4.0 (Nature paper Supplementary Data 1; repository file verified identical)",
+      "paperSupplement": "https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41586-024-07686-5/MediaObjects/41586_2024_7686_MOESM5_ESM.tsv"
+    }
+  ],
+  "aggregation": "Sum syn_count over all neuropil rows for each directed pre/post pair; retain every proofread root, all >=1 site connections and self edges",
+  "upstreamDetectionThreshold": "Published release cleft_score>=50; not all EM synapses or physiology are recovered",
+  "statistics": {
+    "sourceRows": 16847997,
+    "mergedNeuropilRows": 1756014,
+    "isolatedOutgoingNeuronsRetained": 1250,
+    "isolatedIncomingNeuronsRetained": 2165,
+    "selfConnectionsRetained": 0,
+    "minimumPairSites": 1,
+    "maximumPairSites": 2405,
+    "oneSitePairsRetained": 7496016,
+    "transmitterCounts": {
+      "acetylcholine": 86194,
+      "gaba": 19174,
+      "glutamate": 24880,
+      "serotonin": 2281,
+      "dopamine": 5909,
+      "octopamine": 216,
+      "unknown": 601
+    },
+    "superClassCounts": {
+      "optic": 77536,
+      "sensory": 16903,
+      "central": 32388,
+      "ascending": 2362,
+      "visual_projection": 8053,
+      "descending": 1303,
+      "visual_centrifugal": 524,
+      "endocrine": 80,
+      "motor": 106
+    },
+    "rolesCounts": {
+      "0": 120943,
+      "1": 16903,
+      "2": 1303,
+      "3": 106
+    }
+  },
+  "morphology": {
+    "bundled": false,
+    "status": "pending separate 5.36GB all-neuron skeleton acquisition; anchors are not morphology",
+    "url": "https://zenodo.org/records/10877326",
+    "file": "sk_lod1_783_healed_ds2.parquet",
+    "bytes": 5355543468,
+    "md5": "a4c104776f33ec539ef859064c4de3df",
+    "license": "CC-BY-4.0"
+  },
+  "limitations": [
+    "Adult female brain only; not whole CNS, full peripheral sensors/motors or male reconstruction",
+    "EM graph plus predicted transmitter is not validated live dynamics",
+    "Representative annotation anchors do not reconstruct morphology",
+    "No pair-count threshold beyond the published >=1-site proofread graph"
+  ],
+  "packedUtc": "2026-10-21T17:07:03Z",
+  "packingSeconds": 23.887
+}

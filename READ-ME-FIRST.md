@@ -1,0 +1,11 @@
+# Brainfly offline release candidate — 2026-10-25
+
+Extract the entire ZIP to a local folder with at least 8 GB free space. This package bundles Windows x64 Node 24.16.0, npm and pinned dependencies. Run START.cmd, keep its terminal open, and open http://127.0.0.1:4173 in a WebGL2-capable browser. Ctrl+C stops the local server. No registry download, Python, external anatomy installation or separate Node installation is required.
+
+Run VERIFY-PACKAGE.cmd to stream-check every packaged file against SHA-256, including the complete 6.44 GB morphology. Run CHECK-OFFLINE.cmd for typechecking, regression tests, all three source/memory/neural-path audits and a production rebuild. These checks use only bundled local files. START.cmd binds loopback and maps the bundled immutable anatomy directory; it uses no original workstation path. Run VERIFY-PACKAGE.cmd before CHECK-OFFLINE.cmd because rebuilding may regenerate dist files.
+
+Engineering project closure follows the user's 2026-10-25 acceptance of explicitly documented research limits. See README.md, design/ENDGOAL-ACCEPTANCE.md and design/ASSUMPTIONS.md for exact evidence and limits. Native scientific coordinated chemotaxis, spontaneous reproduction and useful conditioning remain research questions. Broader training protocol generalization and every-neural-tick recording are deferred and are not represented as implemented. Historical captured states reconstruct losslessly at their declared recorded cadence; 60 fps playback does not turn sparse capture into unrecorded states.
+
+All live learned weights remain in RAM. Reload/restart creates naive live brains. Recording import is an isolated historical player and cannot restore live learning. No live working weights or user recordings are included in this package.
+
+The full skeleton binary retains all 268,281,651 decoded source node rows and covers every installed graph neuron (139,255). Original parquet is development provenance and is not duplicated in the runtime archive. Binary schema, source hashes and CC BY 4.0 attribution appear in public/data/fafb-783/morphology/manifest.json and index.json. Source: Schlegel et al., https://zenodo.org/records/10877326. Node license and dependency licenses are bundled; see THIRD_PARTY.md.

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.log
+!verification/*.log
+# Large offline-release-only assets (bundled in the release ZIP, not in Git)
+assets/
+tools/
+__pycache__/
+*.pyc

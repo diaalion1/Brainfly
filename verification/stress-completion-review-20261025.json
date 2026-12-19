@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "reports": [
+    {
+      "mode": "SANDBOX",
+      "reviewedUtc": "2026-10-24T21:06:07.089Z",
+      "original": "work/stress-20min-sandbox.json",
+      "originalSha256": "e47d8907539d7d12a40d27e270d25ab6a895022b965f9303bb93c268eb24f7b1",
+      "startedUtc": "2026-10-24T16:09:08.652Z",
+      "finishedUtc": "2026-10-24T16:29:09.982Z",
+      "actualWallSeconds": 1200.7593596000002,
+      "sampleCount": 41,
+      "lastSampleElapsedSeconds": 1200.0032882,
+      "simulatedSeconds": 621.704,
+      "averageSimulatedWallRatio": 0.5177590289257487,
+      "aggregateTicksPerWallSecond": 517.7590289257487,
+      "sampledNeuralTicksPerSecond": {
+        "early": 490.1818181818182,
+        "late": 512.6363636363636,
+        "min": 316,
+        "max": 570
+      },
+      "sampledSimulatedWallRatio": {
+        "early": 0.4901818181818182,
+        "late": 0.5126363636363637,
+        "min": 0.316,
+        "max": 0.57
+      },
+      "metrics": {
+        "pageHeapGrowth": 1260042.1818181816,
+        "workerHeapGrowth": -69122.54545454541,
+        "workerBackingGrowth": 0,
+        "earlyFPS": 27.672727272727272,
+        "lateFPS": 28.20909090909091,
+        "lateEarlyFPSRatio": 1.0193823915900133,
+        "minFPS": 22.6
+      },
+      "checks": {
+        "fullDuration": true,
+        "independentBrains": true,
+        "workerAlive": true,
+        "noErrors": true,
+        "pageHeapBound": true,
+        "workerHeapBound": true,
+        "workerBackingBound": true,
+        "noSustainedFPSDegradation": true,
+        "renderTarget": true,
+        "sourceStable": true
+      },
+      "passed": true,
+      "errorCount": 0,
+      "unexpectedWorkerClosures": 0,
+      "sourceHashCount": 65,
+      "currentSourceMismatches": [],
+      "stableAgainstCurrentSource": true,
+      "pageBackingGrowth": 1466.272727272706,
+      "browserTotalPrivateMemoryGrowth": -3804066.9090908766,
+      "browserTotalWorkingSetGrowth": -2696285.0909091234,
+      "finalBacklogMs": "578408 ms",
+      "limits": {
+        "sandboxRenderedFPS": 20,
+        "postWarmupHeapGrowthBytes": 33554432,
+        "postWarmupBackingGrowthBytes": 33554432,
+        "fpsLateEarlyRatio": 0.8
+      },
+      "interpretation": "A bounded stress observation can detect crashes, sustained growth or degradation in this workload; it cannot prove absence of every memory leak. GC samples include page and actual dedicated neural worker. Render fps is independent of neural ticks/s and simulated/wall ratio.",
+      "scope": "Four independent brains in one dedicated worker, active courtship inputs, plumes/painted pheromones and communication, physics and rendering. Sustained capture/training were not active. Finite recording buffers are covered separately. Backlog reflects processing slower than wall time, not changing neural dt. No leak, crash or sustained rendering decline was detected in the observed 20-minute workload. This does not prove absence of all possible leaks.",
+      "postWarmupLinearSlopesBytesPerSecond": {
+        "pageHeap": 1908.2221937738716,
+        "workerHeap": -89.05367020638957,
+        "workerBacking": 0,
+        "pageBacking": 2.195773349113797
+      }
+    },
+    {
+      "mode": "SCIENTIFIC",
+      "reviewedUtc": "2026-10-24T21:06:07.240Z",
+      "original": "work/stress-20min-scientific.json",
+      "originalSha256": "71616970149f933fd00c8edefa8d5002f4b3edc5b23723921a9a11266ad714e1",
+      "startedUtc": "2026-10-24T16:09:23.734Z",
+      "finishedUtc": "2026-10-24T16:29:24.877Z",
+      "actualWallSeconds": 1200.6898414,
+      "sampleCount": 41,
+      "lastSampleElapsedSeconds": 1200.0097735000002,
+      "simulatedSeconds": 77.039,
+      "averageSimulatedWallRatio": 0.06416228183472662,
+      "aggregateTicksPerWallSecond": 64.16228183472661,
+      "sampledNeuralTicksPerSecond": {
+        "early": 60.45454545454545,
+        "late": 60.54545454545455,
+        "min": 32,
+        "max": 95
+      },
+      "sampledSimulatedWallRatio": {
+        "early": 0.060454545454545455,
+        "late": 0.06054545454545456,
+        "min": 0.032,
+        "max": 0.095
+      },
+      "metrics": {
+        "pageHeapGrowth": 720201.8181818184,
+        "workerHeapGrowth": 96418.9090909101,
+        "workerBackingGrowth": -5,
+        "earlyFPS": 35.31818181818182,
+        "lateFPS": 35.40909090909091,
+        "lateEarlyFPSRatio": 1.0025740025740024,
+        "minFPS": 32.7
+      },
+      "checks": {
+        "fullDuration": true,
+        "independentBrains": true,
+        "workerAlive": true,
+        "noErrors": true,
+        "pageHeapBound": true,
+        "workerHeapBound": true,
+        "workerBackingBound": true,
+        "noSustainedFPSDegradation": true,
+        "renderTarget": true,
+        "sourceStable": true
+      },
+      "passed": true,
+      "errorCount": 0,
+      "unexpectedWorkerClosures": 0,
+      "sourceHashCount": 65,
+      "currentSourceMismatches": [],
+      "stableAgainstCurrentSource": true,
+      "pageBackingGrowth": 3409.272727272706,
+      "browserTotalPrivateMemoryGrowth": 2208488.727272749,
+      "browserTotalWorkingSetGrowth": 1595578.1818182468,
+      "finalBacklogMs": "1123170 ms",
+      "limits": {
+        "sandboxRenderedFPS": 20,
+        "postWarmupHeapGrowthBytes": 33554432,
+        "postWarmupBackingGrowthBytes": 33554432,
+        "fpsLateEarlyRatio": 0.8
+      },
+      "interpretation": "A bounded stress observation can detect crashes, sustained growth or degradation in this workload; it cannot prove absence of every memory leak. GC samples include page and actual dedicated neural worker. Render fps is independent of neural ticks/s and simulated/wall ratio.",
+      "scope": "Four independent brains in one dedicated worker, active courtship inputs, plumes/painted pheromones and communication, physics and rendering. Sustained capture/training were not active. Finite recording buffers are covered separately. Backlog reflects processing slower than wall time, not changing neural dt. No leak, crash or sustained rendering decline was detected in the observed 20-minute workload. This does not prove absence of all possible leaks.",
+      "postWarmupLinearSlopesBytesPerSecond": {
+        "pageHeap": 983.0859922029107,
+        "workerHeap": 111.19420424704812,
+        "workerBacking": -93.62672249334109,
+        "pageBacking": 4.617419020863127
+      }
+    }
+  ]
+}
